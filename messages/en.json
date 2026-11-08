@@ -202,7 +202,7 @@
         "name": "ROOM 01",
         "subtitle": "Natural Living",
         "text": "A natural room by UNICO, layering solid-wood furniture with the softness of Nordic fabrics. A quiet that never grows tiresome, for those staying as if they lived here.",
-        "cta": "See this room",
+        "cta": "Details",
         "alt": "A bedroom where morning light comes through vertical blinds: twin beds in white linen topped with green duck and ice-cream cushions",
         "slug": "unico"
       },
@@ -211,7 +211,7 @@
         "name": "ROOM 02",
         "subtitle": "Urban Vintage",
         "text": "A room built around well-worn leather, brass, and furniture from JOURNAL STANDARD FURNITURE. A little bolder, for those who want an evening that fits the city night.",
-        "cta": "See this room",
+        "cta": "Details",
         "alt": "Illustration of ROOM 02 (not a photo): a bed on a wooden platform beneath an exposed concrete beam, with a corner dining table by the window",
         "slug": "journal-standard-furniture"
       },
@@ -220,7 +220,7 @@
         "name": "ROOM 03",
         "subtitle": "Industrial Modern",
         "text": "A room by CRASH GATE that balances rawness with comfort. Steel and brass details add a spoonful of edge to everyday living. (Details coming soon)",
-        "cta": "See this room",
+        "cta": "Details",
         "alt": "A spacious room before a wall of vertical sheer curtains: a reddish-brown wooden bed, a dining table, a beige chaise and a geometric rug",
         "slug": "crash-gate"
       }

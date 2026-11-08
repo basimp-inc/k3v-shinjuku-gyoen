@@ -18,6 +18,12 @@ import {
   type Stat,
 } from "./topShared";
 
+/** ROOMS 帯の「Details」リンク先（SmartOrder の客室予約ページ）。slug → URL。 */
+const ROOM_BOOKING_URLS: Record<string, string> = {
+  unico: "https://booking-k3vhotel.smartorder.ai/room/905012417", // Natural Living
+  "crash-gate": "https://booking-k3vhotel.smartorder.ai/room/905012415", // Industrial Modern
+};
+
 /**
  * TOPページ本体（デザイン名 "Washed Chambray" / 2026-08-25 クライアント採用）。
  *
@@ -610,10 +616,15 @@ const sampleFaces = [
                       <span>{rm("comingSoon")}</span>
                     </span>
                   ) : (
-                    <Link href={`/rooms/${r.slug}`} className="go">
+                    <a
+                      href={ROOM_BOOKING_URLS[r.slug] ?? `/${locale}/rooms/${r.slug}`}
+                      className="go"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <span>{r.cta}</span>
                       <span aria-hidden="true">→</span>
-                    </Link>
+                    </a>
                   )}
                 </div>
               </article>
