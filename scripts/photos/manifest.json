@@ -92,7 +92,7 @@
       "gamma": 0.854,
       "bytes": 126616
     },
-    "rooms/unico-bedroom": {
+    "rooms/natural-living-bedroom": {
       "src": "~/Downloads/k3v 503/IMG_6305.JPG",
       "frame": "band",
       "crop": {
@@ -112,7 +112,7 @@
       "gamma": 1.442,
       "bytes": 95650
     },
-    "rooms/crash-gate-living": {
+    "rooms/industrial-modern-living": {
       "src": "~/Downloads/IMG_6185.JPG",
       "frame": "band",
       "crop": {

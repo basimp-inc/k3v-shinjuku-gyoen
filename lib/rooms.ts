@@ -1,17 +1,17 @@
-export const ROOM_SLUGS = ["unico", "journal-standard-furniture", "crash-gate"] as const;
+export const ROOM_SLUGS = ["natural-living", "urban-vintage", "industrial-modern"] as const;
 
 export type RoomSlug = (typeof ROOM_SLUGS)[number];
 
 export const roomThemes: Record<RoomSlug, "warm" | "vintage" | "industrial"> = {
-  unico: "warm",
-  "journal-standard-furniture": "vintage",
-  "crash-gate": "industrial",
+  "natural-living": "warm",
+  "urban-vintage": "vintage",
+  "industrial-modern": "industrial",
 };
 
 export const roomTagClass: Record<RoomSlug, string> = {
-  unico: "bg-(--color-accent2) text-(--color-cream)",
-  "journal-standard-furniture": "bg-(--color-vintage-dark) text-(--color-bg-card-deep)",
-  "crash-gate": "bg-(--color-industrial-dark) text-(--color-bg-card-deep)",
+  "natural-living": "bg-(--color-accent2) text-(--color-cream)",
+  "urban-vintage": "bg-(--color-vintage-dark) text-(--color-bg-card-deep)",
+  "industrial-modern": "bg-(--color-industrial-dark) text-(--color-bg-card-deep)",
 };
 
 export function isRoomSlug(value: string): value is RoomSlug {

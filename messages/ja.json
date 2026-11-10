@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "K3V SHINJUKU GYOEN | Not Just a Stay. Live Tokyo Beautifully.",
-    "description": "新宿御苑のすぐそばに建つ、全3室のデザイナーズ民泊「K3V SHINJUKU GYOEN」。部屋ごとに異なる家具ブランドの世界観で、東京を暮らすように滞在する。"
+    "description": "新宿御苑のすぐそばに建つ、全3室のデザイナーズ民泊「K3V SHINJUKU GYOEN」。部屋ごとに異なる世界観で、東京を暮らすように滞在する。"
   },
   "nav": {
     "rooms": "お部屋",
@@ -12,7 +12,7 @@
     "eyebrow": "SHINJUKU GYOEN · DESIGN APARTMENTS",
     "titleLine1": "新宿御苑のすぐそばで、",
     "titleLine2": "東京を暮らすように滞在する。",
-    "description": "新宿御苑のすぐそばに建つ、全3室のデザイナーズ民泊。部屋ごとに違う家具ブランドの世界で、観光ではなく暮らすように東京に滞在する。",
+    "description": "新宿御苑のすぐそばに建つ、全3室のデザイナーズ民泊。部屋ごとに違う世界観で、観光ではなく暮らすように東京に滞在する。",
     "ctaPrimary": "空室を探す",
     "ctaSecondary": "3つの部屋をみてみる",
     "illustrationAlt": "朝日が差し込む窓辺にシャンブレーのシャツが掛かり、手前の丸テーブルにはパキラとモスボール、戸口の奥にツインベッドが見える ROOM 01 のイラスト"
@@ -23,19 +23,19 @@
     "headingLine2": "東京での暮らしそのものを。",
     "pillars": [
       {
-        "tag": "UNICO",
+        "tag": "ROOM 01",
         "title": "北欧ナチュラルな朝",
-        "text": "木の温もりとやわらかな北欧ファブリック。UNICOの家具で揃えたROOM 01は、いつもの朝をちょっと丁寧にしてくれる部屋。"
+        "text": "木の温もりとやわらかな北欧ファブリック。ROOM 01は、いつもの朝をちょっと丁寧にしてくれる部屋。"
       },
       {
-        "tag": "JOURNAL STANDARD FURNITURE",
+        "tag": "ROOM 02",
         "title": "アーバンヴィンテージな夜",
-        "text": "使い込まれた革と真鍮の質感。JOURNAL STANDARD FURNITUREのROOM 02は、都会の夜に馴染む骨太な時間を過ごしたい人へ。"
+        "text": "使い込まれた革と真鍮の質感。ROOM 02は、都会の夜に馴染む骨太な時間を過ごしたい人へ。"
       },
       {
-        "tag": "CRASH GATE",
+        "tag": "ROOM 03",
         "title": "インダストリアルな余白",
-        "text": "無骨さと快適さを両立したCRASH GATEのROOM 03。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。"
+        "text": "無骨さと快適さを両立したROOM 03。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。"
       }
     ]
   },
@@ -84,10 +84,10 @@
     "points": [
       {
         "title": "全室フルリノベーション"
-        },
+      },
       {
         "title": "新品の家具・家電",
-        "text": "UNICO・JOURNAL STANDARD FURNITURE・CRASH GATEの新品家具で統一。"
+        "text": "部屋ごとに選んだ新品の家具で統一。"
       },
       {
         "title": "清潔な水まわり",
@@ -189,35 +189,35 @@
   "rooms": {
     "eyebrow": "ROOMS",
     "heading": "部屋を撮るのではなく、暮らしを撮る。",
-    "description": "3つの部屋には、それぞれ異なる家具ブランドが選んだ暮らし方があります。",
+    "description": "3つの部屋には、それぞれ異なるスタイルの暮らし方があります。",
     "comingSoon": "Coming soon",
     "items": [
       {
-        "tag": "UNICO",
+        "tag": "ROOM 01",
         "name": "ROOM 01",
         "subtitle": "Natural Living",
-        "text": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、UNICOによるナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。",
+        "text": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、ナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。",
         "cta": "詳細",
         "alt": "朝の光が縦ブラインドから入る寝室。白いリネンのツインベッドに、カモとアイスクリームの絵柄の緑のクッションがのっている",
-        "slug": "unico"
+        "slug": "natural-living"
       },
       {
-        "tag": "JOURNAL STANDARD FURNITURE",
+        "tag": "ROOM 02",
         "name": "ROOM 02",
         "subtitle": "Urban Vintage",
-        "text": "使い込まれた革と真鍮、JOURNAL STANDARD FURNITUREの家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。",
+        "text": "使い込まれた革と真鍮、ヴィンテージ調の家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。",
         "cta": "詳細",
         "alt": "ROOM 02 のイメージイラスト（実写ではありません）。打ち放しの梁の下、木の台座にのったベッドと、窓辺の角テーブル",
-        "slug": "journal-standard-furniture"
+        "slug": "urban-vintage"
       },
       {
-        "tag": "CRASH GATE",
+        "tag": "ROOM 03",
         "name": "ROOM 03",
         "subtitle": "Industrial Modern",
-        "text": "CRASH GATEによる、無骨さと快適さを両立した部屋。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。（詳細準備中）",
+        "text": "無骨さと快適さを両立した部屋。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。（詳細準備中）",
         "cta": "詳細",
         "alt": "窓いっぱいの縦型シアーカーテンの前に、赤茶の木のベッドとダイニングテーブル、ベージュのチェイズ、幾何柄のラグがある広い部屋",
-        "slug": "crash-gate"
+        "slug": "industrial-modern"
       }
     ],
     "viewAll": "すべての部屋を見る"
@@ -341,35 +341,35 @@
   "roomsIndex": {
     "meta": {
       "title": "ROOMS | K3V SHINJUKU GYOEN",
-      "description": "UNICO・JOURNAL STANDARD FURNITURE・CRASH GATE。家具ブランドごとに世界観が異なる全3室から、自分らしい東京の部屋を選ぶ。"
+      "description": "ナチュラル・ヴィンテージ・インダストリアル。世界観が異なる全3室から、自分らしい東京の部屋を選ぶ。"
     },
     "eyebrow": "ROOMS",
     "headingLine1": "3つの部屋、",
     "headingLine2": "3つの暮らし方。",
-    "intro": "K3V SHINJUKU GYOENには、家具ブランドごとに空気の違う3つの部屋があります。どこも新宿御苑のすぐそばですが、選ぶ部屋によって過ごす時間の質感は少しずつ変わります。気になる部屋をのぞいてみてください。",
+    "intro": "K3V SHINJUKU GYOENには、部屋ごとに空気の違う3つの部屋があります。どこも新宿御苑のすぐそばですが、選ぶ部屋によって過ごす時間の質感は少しずつ変わります。気になる部屋をのぞいてみてください。",
     "designerEyebrow": "MEET THE DESIGNER",
     "designerHeading": "なぜこの家具を選んだのか。",
     "designerText": "3部屋それぞれの、家具選びの背景を少しだけ紹介します。",
     "designerCta": "家具選びのストーリーを読む"
   },
   "roomDetails": {
-    "unico": {
+    "natural-living": {
       "meta": {
-        "title": "UNICO ROOM — Natural Living | K3V SHINJUKU GYOEN",
-        "description": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、UNICOによるナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。"
+        "title": "ROOM 01 — Natural Living | K3V SHINJUKU GYOEN",
+        "description": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、ナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。"
       },
-      "tag": "UNICO",
+      "tag": "ROOM 01",
       "name": "ROOM 01",
       "subtitle": "Natural Living",
-      "lead": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、UNICOによるナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。",
+      "lead": "無垢材の家具と北欧ファブリックのやわらかさを重ねた、ナチュラルな部屋。長く暮らすように滞在する人のための、飽きのこない心地よさ。",
       "story": [
-        "窓から差し込む光がやわらかく反射するように、無垢材の家具を中心に据えました。UNICOの家具は、使うほどに馴染む木の質感が魅力。旅行のあいだも、自分の家にいるような落ち着きを大事にしたい人に向いています。",
+        "窓から差し込む光がやわらかく反射するように、無垢材の家具を中心に据えました。使うほどに馴染む木の質感が魅力。旅行のあいだも、自分の家にいるような落ち着きを大事にしたい人に向いています。",
         "北欧テキスタイルのクッションやブランケットを添えて、寒色になりがちな朝の光にあたたかみをプラス。朝はコーヒーを淹れて窓辺でゆっくり、夜は間接照明を灯して静かに過ごす——そんな一日のリズムがしっくりくる部屋です。"
       ],
       "highlights": [
         {
           "title": "無垢材家具",
-          "text": "UNICOのダイニングテーブルとチェアを中心に、木のあたたかみをそのまま感じられるしつらえ。"
+          "text": "無垢材のダイニングテーブルとチェアを中心に、木のあたたかみをそのまま感じられるしつらえ。"
         },
         {
           "title": "北欧ファブリック",
@@ -386,8 +386,8 @@
           "value": "Natural Living（北欧ナチュラル）"
         },
         {
-          "label": "家具ブランド",
-          "value": "UNICO"
+          "label": "家具のスタイル",
+          "value": "無垢材 × 北欧ファブリック"
         },
         {
           "label": "チェックイン",
@@ -399,28 +399,28 @@
         }
       ],
       "designerQuote": {
-        "quote": "旅先でも、自宅以上にリラックスしてほしいから、妥協せず本物の家具を選びました。UNICOのソファは、何時間座っても疲れない座り心地を大切にしています。",
+        "quote": "旅先でも、自宅以上にリラックスしてほしいから、妥協せず本物の家具を選びました。ソファは、何時間座っても疲れない座り心地を大切にしています。",
         "name": "K3V デザインチーム"
       },
       "cta": "この部屋について問い合わせる"
     },
-    "journal-standard-furniture": {
+    "urban-vintage": {
       "meta": {
-        "title": "JOURNAL STANDARD FURNITURE ROOM — Urban Vintage | K3V SHINJUKU GYOEN",
-        "description": "使い込まれた革と真鍮、JOURNAL STANDARD FURNITUREの家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。"
+        "title": "ROOM 02 — Urban Vintage | K3V SHINJUKU GYOEN",
+        "description": "使い込まれた革と真鍮、ヴィンテージ調の家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。"
       },
-      "tag": "JOURNAL STANDARD FURNITURE",
+      "tag": "ROOM 02",
       "name": "ROOM 02",
       "subtitle": "Urban Vintage",
-      "lead": "使い込まれた革と真鍮、JOURNAL STANDARD FURNITUREの家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。",
+      "lead": "使い込まれた革と真鍮、ヴィンテージ調の家具でまとめた一室。少し骨太で、都会の夜に馴染むような時間を過ごしたい人へ。",
       "story": [
-        "使い込まれたレザーと真鍮のディテールが主役の部屋です。JOURNAL STANDARD FURNITUREならではの経年変化を楽しむ家具で、新品にはない味わいを表現しました。",
+        "使い込まれたレザーと真鍮のディテールが主役の部屋です。経年変化を楽しめる家具で、新品にはない味わいを表現しました。",
         "写真を撮ってもどこを切り取っても様になる、そんな空間を意識しています。デザインやファッションが好きな人、都会的な夜の時間を楽しみたい人にちょうどいい一室です。"
       ],
       "highlights": [
         {
           "title": "経年変化を楽しむレザー家具",
-          "text": "JOURNAL STANDARD FURNITUREのソファやチェアが、使い込まれた質感を演出します。"
+          "text": "レザーのソファやチェアが、使い込まれた質感を演出します。"
         },
         {
           "title": "真鍮のディテール",
@@ -437,8 +437,8 @@
           "value": "Urban Vintage（アーバンヴィンテージ）"
         },
         {
-          "label": "家具ブランド",
-          "value": "JOURNAL STANDARD FURNITURE"
+          "label": "家具のスタイル",
+          "value": "レザー × 真鍮"
         },
         {
           "label": "チェックイン",
@@ -455,15 +455,15 @@
       },
       "cta": "この部屋について問い合わせる"
     },
-    "crash-gate": {
+    "industrial-modern": {
       "meta": {
-        "title": "CRASH GATE ROOM — Industrial Modern | K3V SHINJUKU GYOEN",
-        "description": "CRASH GATEによるインダストリアルモダンな部屋。現在準備中で、コンクリート・レザー・アイアンブラックの空間を予定しています。"
+        "title": "ROOM 03 — Industrial Modern | K3V SHINJUKU GYOEN",
+        "description": "インダストリアルモダンな部屋。現在準備中で、コンクリート・レザー・アイアンブラックの空間を予定しています。"
       },
-      "tag": "CRASH GATE",
+      "tag": "ROOM 03",
       "name": "ROOM 03",
       "subtitle": "Industrial Modern",
-      "lead": "CRASH GATEによる、無骨さと快適さを両立した部屋。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。（詳細準備中）",
+      "lead": "無骨さと快適さを両立した部屋。スチールと真鍮のディテールが、暮らしにひとさじの緊張感を添えます。（詳細準備中）",
       "story": [
         "コンクリート・レザー・アイアンブラックを組み合わせた、シアターのようなインダストリアルモダンの部屋を準備しています。ラフでエッジの効いた、遊び心のあるロフトの空気感を目指しています。"
       ],
@@ -474,7 +474,7 @@
           "text": "無骨な素材を組み合わせた、シアターのような空間を予定しています。"
         },
         {
-          "title": "CRASH GATEの家具",
+          "title": "ロフトスタイルの家具",
           "text": "遊び心のあるモダンロフトスタイルで統一予定。"
         },
         {
@@ -488,8 +488,8 @@
           "value": "Industrial Modern（インダストリアルモダン）"
         },
         {
-          "label": "家具ブランド",
-          "value": "CRASH GATE"
+          "label": "家具のスタイル",
+          "value": "スチール × レザー × アイアン"
         },
         {
           "label": "公開状況",
@@ -497,7 +497,7 @@
         }
       ],
       "designerQuote": {
-        "quote": "無骨さの中にも、ちゃんとくつろげる座り心地を。CRASH GATEらしい遊び心のある一室を準備しています。",
+        "quote": "無骨さの中にも、ちゃんとくつろげる座り心地を。遊び心のあるインダストリアルな一室を準備しています。",
         "name": "K3V デザインチーム"
       },
       "cta": "この部屋について問い合わせる"
@@ -506,26 +506,26 @@
   "meetDesigner": {
     "meta": {
       "title": "Meet the Designer | K3V SHINJUKU GYOEN",
-      "description": "なぜこの家具を選んだのか。UNICO・JOURNAL STANDARD FURNITURE・CRASH GATE、3部屋の家具選びの背景を紹介します。"
+      "description": "なぜこの家具を選んだのか。3部屋それぞれの家具選びの背景を紹介します。"
     },
     "eyebrow": "MEET THE DESIGNER",
     "headingLine1": "家具を選ぶって、",
     "headingLine2": "暮らし方を選ぶこと。",
-    "intro": "K3V SHINJUKU GYOENの3部屋は、それぞれ異なる家具ブランドとつくりました。「旅先でも、自宅以上にリラックスしてほしい」——その一心で、妥協せず本物の家具を選んでいます。",
+    "intro": "K3V SHINJUKU GYOENの3部屋は、それぞれ異なるスタイルでつくりました。「旅先でも、自宅以上にリラックスしてほしい」——その一心で、妥協せず本物の家具を選んでいます。",
     "notesHeading": "家具選びのこだわり",
     "notes": [
       {
-        "room": "UNICO",
+        "room": "ROOM 01",
         "tag": "ROOM 01",
-        "quote": "unicoのソファは、何時間座っても疲れない硬さを重視して選びました。木の家具は使うほどに馴染むので、長く滞在する人ほど心地よく感じてもらえるはずです。"
+        "quote": "ソファは、何時間座っても疲れない硬さを重視して選びました。木の家具は使うほどに馴染むので、長く滞在する人ほど心地よく感じてもらえるはずです。"
       },
       {
-        "room": "JOURNAL STANDARD FURNITURE",
+        "room": "ROOM 02",
         "tag": "ROOM 02",
         "quote": "経年変化した革の質感は、新品のソファでは絶対に出せません。少し骨太な家具を選ぶことで、都会の夜に似合う部屋になったと思います。"
       },
       {
-        "room": "CRASH GATE",
+        "room": "ROOM 03",
         "tag": "ROOM 03",
         "quote": "無骨な素材でも、座ってみると「あ、ちゃんと快適」と思ってもらえるバランスを探しています。詳細は近日公開予定です。"
       }
@@ -588,7 +588,7 @@
         {
           "step": "01",
           "title": "部屋を選ぶ",
-          "text": "UNICO・JOURNAL STANDARD FURNITURE・CRASH GATE、3つの部屋から気になる一室を選んでください。"
+          "text": "Natural Living・Urban Vintage・Industrial Modern、3つの部屋から気になる一室を選んでください。"
         },
         {
           "step": "02",
@@ -615,7 +615,7 @@
     },
     "hero": {
       "chipN": "Room 01 — 03",
-      "chipT": "unico · JSF · Crash Gate",
+      "chipT": "Natural · Vintage · Industrial",
       "side": "Est. 2026 — Shinjuku, Tokyo",
       "stamp": "Room 01 / Morning",
       "vertical": "洗いざらしのデニムみたいな、東京の朝。"
@@ -633,16 +633,16 @@
     "footer": {
       "copyright": "© 2026 K3V Shinjuku Gyoen",
       "credit": "Washed Chambray — Wood × Denim × Forest × Shadow",
-      "desc": "新宿御苑のすぐそばで、東京を暮らすように滞在する。家具ブランドごとにコンセプトが異なる、全3室のデザイナーズ民泊。",
+      "desc": "新宿御苑のすぐそばで、東京を暮らすように滞在する。部屋ごとにコンセプトが異なる、全3室のデザイナーズ民泊。",
       "houseH": "House",
       "i1": "ハウスルール",
       "i2": "よくある質問",
       "i3": "プライバシー",
       "i4": "住宅宿泊事業法 表示",
       "infoH": "Info",
-      "s1": "Room 01 — unico",
-      "s2": "Room 02 — journal standard",
-      "s3": "Room 03 — crash gate",
+      "s1": "Room 01 — Natural Living",
+      "s2": "Room 02 — Urban Vintage",
+      "s3": "Room 03 — Industrial Modern",
       "stayH": "Stay"
     },
     "display": {

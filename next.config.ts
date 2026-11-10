@@ -3,8 +3,29 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin();
 
+/* 2026-11-10：家具メーカー名をサイトから外した（ユーザー指示）。旧 slug・旧写真ファイル名には
+   メーカー名が入っていたので、新しい名前へ恒久リダイレクトする。
+   /rooms/* の下層ページは今は無いので、部屋の URL は TOP の ROOMS 節へ送る。 */
+const OLD_ROOM_SLUGS = ["unico", "journal-standard-furniture", "crash-gate"];
+const OLD_PHOTOS: Record<string, string> = {
+  "unico-bedroom.webp": "natural-living-bedroom.webp",
+  "crash-gate-living.webp": "industrial-modern-living.webp",
+};
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      ...OLD_ROOM_SLUGS.flatMap((slug) => [
+        { source: `/:locale(ja|en|zh)/rooms/${slug}`, destination: "/:locale#rooms", permanent: true },
+        { source: `/rooms/${slug}`, destination: "/ja#rooms", permanent: true },
+      ]),
+      ...Object.entries(OLD_PHOTOS).map(([from, to]) => ({
+        source: `/photos/rooms/${from}`,
+        destination: `/photos/rooms/${to}`,
+        permanent: true,
+      })),
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);

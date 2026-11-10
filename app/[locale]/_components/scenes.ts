@@ -432,7 +432,7 @@ export const GYOEN_SQ = String.raw`
             </svg>
 `;
 
-/* ROOM 01 の2枚目（503 号室・UNICO・ソファの一角の朝）。1枚目は実写（public/photos/rooms/unico-bedroom.webp）。
+/* ROOM 01 の2枚目（503 号室・UNICO・ソファの一角の朝）。1枚目は実写（public/photos/rooms/natural-living-bedroom.webp）。
    元写真 IMG_6319.JPG の切り出し（x 928〜5330, y 880〜3960 → 1000×700）。座標はその切り出しのピクセル座標。
    写真にあるもの：壁のアート、緑のソファ、ドット柄のクッション、サイドテーブルとスピーカー。
    **手描きの足し物**：窓の形で壁に落ちる朝日と木の葉影、畳んだシャンブレーのスロー。
@@ -837,7 +837,7 @@ export const ROOM2 = String.raw`
 `;
 
 /* ROOM 03（CRASH GATE）の帯の2枚目（ランプとグレーのソファの部屋＝ユニットA の一角）。1枚目は実写
-   （public/photos/rooms/crash-gate-living.webp）。元写真は IMG_6264.JPG の切り出し
+   （public/photos/rooms/industrial-modern-living.webp）。元写真は IMG_6264.JPG の切り出し
    （x 2000〜6000, y 600〜3400 → 1000×700）。部屋割りはユーザー確定（2026-10-11）。
    写真にあるもの：アークのフロアランプ、シアーのカーテン、ダイニングテーブルと椅子、緑のクッション、革ポーチ。
    **手描きの足し物**：朝のマグカップと湯気、ランプと窓の光。

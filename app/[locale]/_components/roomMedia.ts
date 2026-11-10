@@ -29,16 +29,16 @@ export type RoomMedia = {
 
 export const ROOM_MEDIA: Record<RoomSlug, RoomMedia> = {
   /* ROOM 01 / UNICO = 503 号室（承認済み）。実写（寝室）→ イラスト（ソファの一角の朝） */
-  unico: {
+  "natural-living": {
     slides: [
-      { kind: "photo", src: "/photos/rooms/unico-bedroom.webp", width: 1500, height: 1125, stamp: "name" },
+      { kind: "photo", src: "/photos/rooms/natural-living-bedroom.webp", width: 1500, height: 1125, stamp: "name" },
       { kind: "scene", svg: S.ROOM1, stamp: "morning" },
     ],
   },
 
   /* ROOM 02 / JOURNAL STANDARD FURNITURE。クライアント未承認のため一時非公開（Coming soon）。
      元写真は無く、コンセプト絵をガイドに沿って描き直したイラストのみ */
-  "journal-standard-furniture": {
+  "urban-vintage": {
     comingSoon: true,
     slides: [{ kind: "scene", svg: S.ROOM2, stamp: "comingSoon" }],
   },
@@ -46,9 +46,9 @@ export const ROOM_MEDIA: Record<RoomSlug, RoomMedia> = {
   /* ROOM 03 / CRASH GATE = ランプとグレーのソファの部屋（ユーザー確定 2026-10-11。部屋番号は本人申告で「303」。
      TASK.md の候補 305/401 とは違うので、305 の誤記かどうかは未確認）。実写（ベッド・ダイニング・ラグの全景）→
      イラスト（アークのランプの一角）。2枚目の stamp も部屋名（"morning" は ROOM 01 の文言なので使わない） */
-  "crash-gate": {
+  "industrial-modern": {
     slides: [
-      { kind: "photo", src: "/photos/rooms/crash-gate-living.webp", width: 1500, height: 1125, stamp: "name" },
+      { kind: "photo", src: "/photos/rooms/industrial-modern-living.webp", width: 1500, height: 1125, stamp: "name" },
       { kind: "scene", svg: S.ROOM3, stamp: "name" },
     ],
   },

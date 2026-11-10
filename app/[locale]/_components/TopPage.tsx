@@ -20,8 +20,8 @@ import {
 
 /** ROOMS 帯の「Details」リンク先（SmartOrder の客室予約ページ）。slug → URL。 */
 const ROOM_BOOKING_URLS: Record<string, string> = {
-  unico: "https://booking-k3vhotel.smartorder.ai/room/905012417", // Natural Living
-  "crash-gate": "https://booking-k3vhotel.smartorder.ai/room/905012415", // Industrial Modern
+  "natural-living": "https://booking-k3vhotel.smartorder.ai/room/905012417", // Natural Living
+  "industrial-modern": "https://booking-k3vhotel.smartorder.ai/room/905012415", // Industrial Modern
 };
 
 /**

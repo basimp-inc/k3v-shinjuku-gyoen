@@ -73,7 +73,7 @@ export const PHOTOS = [
          （2026-10-11 承認：503 = ROOM 01 / UNICO、ランプとグレーのソファの部屋 = ROOM 03 / CRASH GATE）。
          ROOM 02 は元写真が無いので置かない --- */
   {
-    out: "rooms/unico-bedroom",
+    out: "rooms/natural-living-bedroom",
     frame: "band",
     src: "IMG_6305.JPG",
     // 6000×4000 から 4:3（5333×4000）。左の戸枠（原画の左 11%）を外し、壁のアートは切らない
@@ -81,7 +81,7 @@ export const PHOTOS = [
   },
 
   {
-    out: "rooms/crash-gate-living",
+    out: "rooms/industrial-modern-living",
     frame: "band",
     src: "IMG_6185.JPG",
     // 6000×4000 から 4:3。左の窓・ベッド・ダイニング・チェイズ・ラグが入る。2枚目のイラスト（ランプの一角）とは別の画角
