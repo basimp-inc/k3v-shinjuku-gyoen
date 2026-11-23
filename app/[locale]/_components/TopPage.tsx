@@ -611,6 +611,7 @@ const sampleFaces = [
                     <span className="tag">{r.tag}</span>
                   </div>
                   <h3>{r.subtitle}</h3>
+                  <div className="gos">
                   {media.comingSoon ? (
                     <span className="go is-disabled" aria-disabled="true">
                       <span>{rm("comingSoon")}</span>
@@ -626,6 +627,19 @@ const sampleFaces = [
                       <span aria-hidden="true">→</span>
                     </a>
                   )}
+                  {media.viewer3d && (
+                    /* 静的ファイルなので next-intl の Link ではなく素の <a>。ビューアは ?lang= で言語を合わせる */
+                    <a
+                      href={`${media.viewer3d}?lang=${locale}`}
+                      className="go go-3d"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <span>{rm("view3d")}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                  </div>
                 </div>
               </article>
               <div className="seam" aria-hidden="true" />

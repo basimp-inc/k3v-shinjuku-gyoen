@@ -47,3 +47,6 @@ next-env.d.ts
 # 撮り直した時点のデザインになる。8/24 時点の絵は PDF 側にしかない）。
 docs/review-2026-08-24/screens/
 docs/review-2026-08-24/*.html
+
+# 3D viewer models are hosted on Vercel Blob (see public/3d/*/README.md)
+public/3d/**/*.glb

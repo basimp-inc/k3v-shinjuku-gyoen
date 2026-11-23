@@ -25,11 +25,16 @@ export type RoomMedia = {
   slides: RoomSlide[];
   /** true のとき帯を薄くして、リンクを「Coming soon」の無効表示にする（ROOM 02 の一時非公開） */
   comingSoon?: boolean;
+  /** 3D ビューア（Blender → three.js の単体ページ、public/3d/ 以下）。あれば帯に「3Dで見る」を出し、新しいタブで開く。
+   *  Coming soon の間も出す（下見用）。.glb は Vercel Blob に置く（public/3d/<slug>/README.md） */
+  viewer3d?: string;
 };
 
 export const ROOM_MEDIA: Record<RoomSlug, RoomMedia> = {
-  /* ROOM 01 / UNICO = 503 号室（承認済み）。実写（寝室）→ イラスト（ソファの一角の朝） */
+  /* ROOM 01 / UNICO = 503 号室（承認済み）。実写（寝室）→ イラスト（ソファの一角の朝）。
+     2026-11-23：Blender で作った 503 の 3D ビューアを追加（帯に「3Dで見る」） */
   "natural-living": {
+    viewer3d: "/3d/natural-living/index.html",
     slides: [
       { kind: "photo", src: "/photos/rooms/natural-living-bedroom.webp", width: 1500, height: 1125, stamp: "name" },
       { kind: "scene", svg: S.ROOM1, stamp: "morning" },

@@ -1369,3 +1369,8 @@ CLAUDE.md の HERO 節（実写ベースのフラット図形並べは不採用�
 - ⚠️ 未コミット：HERO・ROOM3 のイラスト、`TopPage.tsx`・`topShared.tsx`・`top-design.css`・messages、`scripts/`、`public/photos/`、`docs/review-2026-10-11/`
 - ⚠️ `/stay` も 404（`/rooms/*` と同じく 95a35ae で削除済み）。ナビ・ヒーロー・ACCESS・フッターの
   「空室を探す」が全部ここを指している。本番ビルドでは `<Link>` のプリフェッチが 404 をコンソールに出す
+- [~] **ROOM 01 Natural Living（503）の 3D ビューア（2026-11-23）**：Blender → three.js の単体ページを `public/503/3d_view/503/` から
+      `public/3d/natural-living/` へ移し、ROOM 01 の帯の「詳細」の隣に「3Dで見る」（新しいタブ、`?lang=` で言語を合わせる）。
+      `.glb` 9 本（約 285 MB）は `.gitignore` し Vercel Blob へ（手順は同フォルダの README.md）。`/3d/natural-living` は index.html へリダイレクト。
+      **残り**：Blob へのアップロードと `index.html` の `GLB_BLOB` の記入（未記入だと本番で .glb が 404）。
+      ビューアの意匠（暗色・明朝・浮世絵）は「チープシック」より格調寄りなので、クライアント確認を推奨

@@ -24,6 +24,9 @@ const nextConfig: NextConfig = {
         destination: `/photos/rooms/${to}`,
         permanent: true,
       })),
+      /* 3D ビューア：proxy.ts の matcher は「.」を含むパスしか素通ししないので、index.html まで書かないと
+         /ja/3d/... に回されて 404 になる。フォルダ名だけで来た時の受け皿 */
+      { source: "/3d/:room((?!.*\\.).*)", destination: "/3d/:room/index.html", permanent: false },
     ];
   },
 };
