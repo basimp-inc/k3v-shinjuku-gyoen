@@ -1,6 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { BOOKING_URL } from "@/lib/booking";
+import { trackCheckAvailability, trackRoomClick } from "@/lib/analytics";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import TopBehaviour from "./TopBehaviour";
@@ -344,7 +345,7 @@ const sampleFaces = [
               </span>
             ))}
           </div>
-          <a href={BOOKING_URL} className="btn btn-ink">
+          <a href={BOOKING_URL} className="btn btn-ink" {...trackCheckAvailability("header")}>
             <span>{nav("book")}</span>
             {arrow}
           </a>
@@ -362,7 +363,7 @@ const sampleFaces = [
                 {nav(key)}
               </a>
             ))}
-            <a href={BOOKING_URL} className="btn btn-ink">
+            <a href={BOOKING_URL} className="btn btn-ink" {...trackCheckAvailability("menu")}>
               <span>{nav("book")}</span>
               {arrow}
             </a>
@@ -393,7 +394,7 @@ const sampleFaces = [
               <span className="edge" aria-hidden="true" />
               <p className="jp">{hero("description")}</p>
               <div className="acts">
-                <a href={BOOKING_URL} className="btn btn-thread">
+                <a href={BOOKING_URL} className="btn btn-thread" {...trackCheckAvailability("hero")}>
                   <span>{hero("ctaPrimary")}</span>
                   {arrow}
                 </a>
@@ -622,6 +623,7 @@ const sampleFaces = [
                       className="go"
                       target="_blank"
                       rel="noopener noreferrer"
+                      {...trackRoomClick(r.slug, "details")}
                     >
                       <span>{r.cta}</span>
                       <span aria-hidden="true">→</span>
@@ -634,6 +636,7 @@ const sampleFaces = [
                       className="go go-3d"
                       target="_blank"
                       rel="noopener"
+                      {...trackRoomClick(r.slug, "view3d")}
                     >
                       <span>{rm("view3d")}</span>
                       <span aria-hidden="true">↗</span>
@@ -671,7 +674,7 @@ const sampleFaces = [
               <div className="hoods rv d2">
               </div>
 
-              <a href={BOOKING_URL} className="btn btn-ink access-cta rv d2">
+              <a href={BOOKING_URL} className="btn btn-ink access-cta rv d2" {...trackCheckAvailability("access")}>
                 <span>{acc("cta")}</span>
                 {arrow}
               </a>
@@ -696,7 +699,7 @@ const sampleFaces = [
             <a href="#rooms">{t("footer.s1")}</a>
             <a href="#rooms">{t("footer.s2")}</a>
             <a href="#rooms">{t("footer.s3")}</a>
-            <a href={BOOKING_URL}>{nav("book")}</a>
+            <a href={BOOKING_URL} {...trackCheckAvailability("footer")}>{nav("book")}</a>
           </div>
           <div className="ft-col">
             <h5>{t("footer.houseH")}</h5>

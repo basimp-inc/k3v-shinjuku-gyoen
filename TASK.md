@@ -1374,3 +1374,8 @@ CLAUDE.md の HERO 節（実写ベースのフラット図形並べは不採用�
       `.glb` 9 本（約 285 MB）は `.gitignore` し Vercel Blob へ（手順は同フォルダの README.md）。`/3d/natural-living` は index.html へリダイレクト。
       **残り**：Blob へのアップロードと `index.html` の `GLB_BLOB` の記入（未記入だと本番で .glb が 404）。
       ビューアの意匠（暗色・明朝・浮世絵）は「チープシック」より格調寄りなので、クライアント確認を推奨
+- [~] **GA4 クリック計測（2026-11-26）**：Google タグと、「空室を探す」・部屋カードのクリックイベントを追加。
+      設計は `docs/superpowers/specs/2026-11-26-ga4-click-tracking-design.md`
+      実装と開発サーバーでの確認は完了（`lib/analytics.ts`・`components/GoogleAnalytics.tsx`）。
+      **残り**：プライバシーポリシー掲示（ページ作成は後回し：2026-11-26 ユーザー判断）→ Vercel（Production のみ）に `NEXT_PUBLIC_GA_ID` → デプロイ →
+      GA4 でカスタムディメンション登録と受信確認（手順は設計メモの「公開の手順」）

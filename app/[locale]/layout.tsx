@@ -8,6 +8,8 @@ import "../globals.css";
 import Nav from "@/components/Nav";
 import MobileBottomNav from "@/components/MobileBottomNav";
 import Footer from "@/components/Footer";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
+import { GA_ID } from "@/lib/analytics";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -57,6 +59,7 @@ export default async function RootLayout({
             <MobileBottomNav />
           </div>
         </NextIntlClientProvider>
+        {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
       </body>
     </html>
   );
