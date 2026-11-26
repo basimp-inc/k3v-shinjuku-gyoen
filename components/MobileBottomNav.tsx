@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { routing } from "@/i18n/routing";
+import { BOOKING_URL } from "@/lib/booking";
 import { Link, usePathname } from "@/i18n/navigation";
 
 /**
@@ -165,7 +166,7 @@ export default function MobileBottomNav() {
         {items.map(({ id, icon }) => renderItem(id, icon))}
 
         <a
-          href={`/${locale}/stay`}
+          href={BOOKING_URL}
           className="mx-1 -mt-6 flex h-14 shrink-0 items-center gap-1.5 rounded-full bg-(--color-accent) px-4 text-(--color-cream) shadow-[0_8px_16px_-6px_rgb(var(--color-shadow)/0.35)] transition-transform duration-200 active:scale-95"
         >
           <BedIcon className="h-5 w-5 shrink-0" />

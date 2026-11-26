@@ -1,6 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Link } from "@/i18n/navigation";
+import { BOOKING_URL } from "@/lib/booking";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import TopBehaviour from "./TopBehaviour";
@@ -344,10 +344,10 @@ const sampleFaces = [
               </span>
             ))}
           </div>
-          <Link href="/stay" className="btn btn-ink">
+          <a href={BOOKING_URL} className="btn btn-ink">
             <span>{nav("book")}</span>
             {arrow}
-          </Link>
+          </a>
           <LangSwitch locale={locale} />
           <input type="checkbox" id="burger-in" className="burger-in" />
           <label htmlFor="burger-in" className="burger-scrim" aria-hidden="true" />
@@ -362,10 +362,10 @@ const sampleFaces = [
                 {nav(key)}
               </a>
             ))}
-            <Link href="/stay" className="btn btn-ink">
+            <a href={BOOKING_URL} className="btn btn-ink">
               <span>{nav("book")}</span>
               {arrow}
-            </Link>
+            </a>
           </nav>
         </div>
       </header>
@@ -393,10 +393,10 @@ const sampleFaces = [
               <span className="edge" aria-hidden="true" />
               <p className="jp">{hero("description")}</p>
               <div className="acts">
-                <Link href="/stay" className="btn btn-thread">
+                <a href={BOOKING_URL} className="btn btn-thread">
                   <span>{hero("ctaPrimary")}</span>
                   {arrow}
-                </Link>
+                </a>
                 <a href="#rooms" className="btn btn-line" style={{ color: "var(--cham-pale)" }}>
                   <span>{hero("ctaSecondary")}</span>
                 </a>
@@ -671,10 +671,10 @@ const sampleFaces = [
               <div className="hoods rv d2">
               </div>
 
-              <Link href="/stay" className="btn btn-ink access-cta rv d2">
+              <a href={BOOKING_URL} className="btn btn-ink access-cta rv d2">
                 <span>{acc("cta")}</span>
                 {arrow}
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -696,7 +696,7 @@ const sampleFaces = [
             <a href="#rooms">{t("footer.s1")}</a>
             <a href="#rooms">{t("footer.s2")}</a>
             <a href="#rooms">{t("footer.s3")}</a>
-            <Link href="/stay">{nav("book")}</Link>
+            <a href={BOOKING_URL}>{nav("book")}</a>
           </div>
           <div className="ft-col">
             <h5>{t("footer.houseH")}</h5>

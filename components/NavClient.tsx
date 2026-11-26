@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowIcon } from "./icons";
 import LocaleSwitcher from "./LocaleSwitcher";
+import { BOOKING_URL } from "@/lib/booking";
 
 type NavLink = {
   label: string;
@@ -65,7 +66,7 @@ export default function NavClient({ locale, links, ctaLabel }: NavClientProps) {
 
         <div className='flex shrink-0 items-center gap-2 md:gap-3'>
           <LocaleSwitcher />
-          <a href={`/${locale}/stay`} className='group hidden items-center gap-2 rounded-full bg-(--color-accent) px-5 py-2.5 text-sm text-(--color-cream) transition-all duration-200 hover:bg-(--color-accent-dark) hover:scale-[1.03] lg:inline-flex'>
+          <a href={BOOKING_URL} className='group hidden items-center gap-2 rounded-full bg-(--color-accent) px-5 py-2.5 text-sm text-(--color-cream) transition-all duration-200 hover:bg-(--color-accent-dark) hover:scale-[1.03] lg:inline-flex'>
             {ctaLabel}
             <ArrowIcon className='h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5' />
           </a>

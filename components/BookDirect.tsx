@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { ShieldIcon, CalendarIcon, BookIcon, ClockIcon, HeadsetIcon, ArrowIcon } from "./icons";
 import Reveal from "./Reveal";
-import { Link } from "@/i18n/navigation";
+import { BOOKING_URL } from "@/lib/booking";
 
 type Benefit = {
   title: string;
@@ -50,13 +50,13 @@ export default async function BookDirect({ showCta = true }: { showCta?: boolean
 
         {showCta && (
           <Reveal delay={150}>
-            <Link
-              href="/stay"
+            <a
+              href={BOOKING_URL}
               className="group mt-10 inline-flex items-center gap-2 rounded-full bg-(--color-accent) px-7 py-3.5 text-sm text-(--color-cream) transition-all duration-200 hover:scale-[1.03] hover:bg-(--color-accent-dark)"
             >
               {t("cta")}
               <ArrowIcon className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-            </Link>
+            </a>
           </Reveal>
         )}
       </div>
