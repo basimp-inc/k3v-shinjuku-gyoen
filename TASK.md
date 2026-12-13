@@ -1379,3 +1379,6 @@ CLAUDE.md の HERO 節（実写ベースのフラット図形並べは不採用�
       実装と開発サーバーでの確認は完了（`lib/analytics.ts`・`components/GoogleAnalytics.tsx`）。
       **残り**：プライバシーポリシー掲示（ページ作成は後回し：2026-11-26 ユーザー判断）→ Vercel（Production のみ）に `NEXT_PUBLIC_GA_ID` → デプロイ →
       GA4 でカスタムディメンション登録と受信確認（手順は設計メモの「公開の手順」）
+- [x] **ROOM 03 Industrial Modern（305）の 3D ビューア（2026-12-13）**：`public/3d/industrial-modern/` に置き、ROOM 03 の帯に「3Dで見る」。
+      `?lang=` に対応、`.glb`・`.bin` 10 本（約 107 MB）は `.gitignore` して Blob の `3d/industrial-modern/` へアップロード済み。
+      ⚠️ 予備の丸ごと glb（`305_*_opt.glb`・`m305c_*.glb`）は未受領（包みが壊れた時だけ使う）

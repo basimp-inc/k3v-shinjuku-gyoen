@@ -52,6 +52,7 @@ export const ROOM_MEDIA: Record<RoomSlug, RoomMedia> = {
      TASK.md の候補 305/401 とは違うので、305 の誤記かどうかは未確認）。実写（ベッド・ダイニング・ラグの全景）→
      イラスト（アークのランプの一角）。2枚目の stamp も部屋名（"morning" は ROOM 01 の文言なので使わない） */
   "industrial-modern": {
+    viewer3d: "/3d/industrial-modern/index.html",   // 2026-12-13：Blender で作った 305 の 3D ビューア（ユーザー指示で ROOM 03 に）
     slides: [
       { kind: "photo", src: "/photos/rooms/industrial-modern-living.webp", width: 1500, height: 1125, stamp: "name" },
       { kind: "scene", svg: S.ROOM3, stamp: "name" },

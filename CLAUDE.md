@@ -31,6 +31,7 @@
 
 **3D ビューア（2026-11-23）**：503 を Blender で作った three.js の単体ページ = ROOM 01 Natural Living（ユーザー確認済み）。
 `public/3d/natural-living/`（`.glb` は Vercel Blob、手順は同フォルダの README.md）。帯の「3Dで見る」から新しいタブで開く。
+**3D ビューア（2026-12-13）**：305 の three.js ページ = ROOM 03 Industrial Modern（ユーザー指示）。`public/3d/industrial-modern/`（`.glb`・`.bin` は Blob）。
 
 **写真を割り当てるのは、部屋割りが承認された室だけ。** 305 の洗面（IMG_6369〜6375）と別ユニットを混ぜない。
 

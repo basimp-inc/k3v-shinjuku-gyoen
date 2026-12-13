@@ -22,6 +22,7 @@ window.DBG=/[?&]debug/.test(location.search); window.__t0=performance.now();
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yomogi&family=Caveat:wght@500&family=Long+Cang&family=LXGW+WenKai+TC&family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+TC:wght@900&family=Zen+Kaku+Gothic+New:wght@700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&family=Shippori+Mincho+B1:wght@400;500&family=Zen+Old+Mincho&family=Zen+Kaku+Gothic+New:wght@300&family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@600&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Zhi+Mang+Xing&family=Noto+Sans+SC:wght@300;400&family=Noto+Sans+TC:wght@300;400&family=Noto+Serif+SC&family=Noto+Serif+TC&display=swap" rel="stylesheet">
 <style>
   :root{ --ink:#e8e2d6; --ink2:#9a948a; --ink3:#57534c; --ink4:#6f6a62; --line:rgba(232,226,214,.28);
@@ -292,7 +293,7 @@ window.DBG=/[?&]debug/.test(location.search); window.__t0=performance.now();
     color:#2a211b;font-family:'Shippori Mincho B1',serif;font-size:13.5px;letter-spacing:.1em;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .6s}
   #tapHint::before{content:'';position:absolute;inset:0;background:url(title/grain.webp) center/320px repeat;opacity:.13;mix-blend-mode:multiply;pointer-events:none}
   #tapHint svg{width:22px;height:22px;flex:none} #tapHint svg *{fill:none;stroke:#2a211b;stroke-width:1.4;stroke-linecap:round}
-  html.lite body.air #tapHint.show{display:flex} #tapHint.show.vis{opacity:1}
+  body.air #tapHint.show{display:flex} #tapHint.show.vis{opacity:1}
   #guide{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:40;width:min(292px,86vw);padding:18px 20px 14px;box-sizing:border-box;display:none;
     background:rgba(246,240,226,.6);-webkit-backdrop-filter:blur(9px) saturate(.9);backdrop-filter:blur(9px) saturate(.9);border:1px solid rgba(60,45,30,.4);box-shadow:0 4px 18px rgba(0,0,0,.3);
     color:#2a211b;font-family:'Shippori Mincho B1',serif;opacity:0;transition:opacity .5s}
@@ -336,12 +337,58 @@ window.DBG=/[?&]debug/.test(location.search); window.__t0=performance.now();
   .rtag::after{content:'';position:absolute;left:50%;bottom:0;width:1px;height:12px;background:var(--line)}
   .rtag:hover{color:#fff}
   .rtag:hover::after{background:var(--acc)}
+  #pplBox .ptag.pt{pointer-events:auto!important;cursor:pointer;box-sizing:border-box;align-items:center;gap:8px;transition:background .3s;outline:none}
+  #pplBox .ptag.pt:hover,#pplBox .ptag.pt:focus-visible{background:rgba(246,240,226,.68)}
+  #pplBox .ptag.pt.open{background:rgba(219,196,146,.9)}
+  #pplBox .ptag.pt .kj{min-width:0;flex:0 1 auto} #pplBox .ptag.pt .kj svg{max-width:100%}
+  #pplBox .ptag.pt .en{font-size:13px;letter-spacing:.14em;white-space:nowrap;line-height:26px}
+  #pplBox .ptag.pt .chev{margin-left:auto;flex:none;width:7px;height:7px;border-right:1.3px solid #5a4e42;border-bottom:1.3px solid #5a4e42;transform:translateY(-2px) rotate(45deg);transition:transform .3s;position:relative}
+  #pplBox .ptag.pt.open .chev{transform:translateY(2px) rotate(-135deg)}
+  #pplBox .ptag.pt.dis{opacity:.4;pointer-events:none!important}
+  body.applOn #tapHint{display:none!important}
+  #applHow{position:fixed;inset:0;z-index:9000;background:#0f0d0b;display:none} #applHow.on{display:block} #applHow iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  #applHow button{position:absolute;right:max(18px,env(safe-area-inset-right,0px));top:max(14px,env(safe-area-inset-top,0px));padding:8px 6px;border:0;background:none;color:#cdc1ac;font:400 13px/1 var(--af,'Noto Sans JP',sans-serif);letter-spacing:.3em;cursor:pointer;opacity:.8} #applHow button:hover{opacity:1}
+  @media (max-width:819px){ #applHow button{top:max(14px,env(safe-area-inset-top,0px));font-size:12px} }   /* 12/06 手机:「もどる」は右上(真ん中だと題・訳語と重なる) */
+  /* ---- 12/06 家電はどこ(冷蔵庫のシール):左に冷蔵庫の側面と五枚のシール、右は本物の見取り図。シールに乗ると場所に印、押すと使い方へ ---- */
+  #applOv{position:fixed;inset:0;z-index:8;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s;
+        --disp:'Dela Gothic One',sans-serif;--sm:'Zen Kaku Gothic New',sans-serif;--hand:'Yomogi',cursive}
+  #applOv.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+  body[data-lang="en"] #applOv{--hand:'Caveat',cursive}
+  body[data-lang="zh"] #applOv{--disp:'ZCOOL QingKe HuangYou','Dela Gothic One',sans-serif;--sm:'Noto Sans SC',sans-serif;--hand:'Long Cang',cursive}
+  body[data-lang="zt"] #applOv{--disp:'Noto Sans TC','Dela Gothic One',sans-serif;--sm:'Noto Sans TC',sans-serif;--hand:'LXGW WenKai TC',cursive}
+  #applOv .dk{position:absolute;inset:0;background:rgba(27,25,22,.42);opacity:0;transition:opacity .25s}
+  #applOv.act .dk{opacity:1}
+  #applOv .mk{position:absolute;inset:0}
+  #applOv .ring{position:absolute;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;background:radial-gradient(circle,rgba(243,236,220,.85) 0,rgba(243,236,220,.35) 55%,rgba(243,236,220,0) 70%);opacity:0;transform:scale(.4);transition:opacity .25s,transform .4s cubic-bezier(.2,1.4,.4,1)}
+  #applOv .ring.on{opacity:1;transform:scale(1)}
+  #applOv .mini{position:absolute;box-sizing:border-box;border:8px solid #f3ecdc;box-shadow:0 6px 10px rgba(27,25,22,.45);opacity:0;transition:opacity .15s,transform .15s;background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.85%22 numOctaves=%222%22 stitchTiles=%22stitch%22/%3E%3CfeColorMatrix values=%220 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .2 0%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22/%3E%3C/svg%3E')}
+  #applOv .mini.on{opacity:1;transition:opacity .12s,transform .38s cubic-bezier(.2,1.8,.4,1)}
+  #applOv .fr{position:absolute;left:0;top:0;width:446px;height:900px;transform-origin:0 0;font-weight:400;color:#1b1916;user-select:none;-webkit-user-select:none}
+  #applOv .fr .ph{position:absolute;left:40px;top:0;width:366px;height:900px;overflow:hidden;box-shadow:0 0 0 1px rgba(27,25,22,.35),10px 0 26px -8px rgba(0,0,0,.55)}
+  #applOv .fr .ph img{display:block;width:366px;height:auto;max-width:none;pointer-events:none}
+  #applOv .note{position:absolute;left:114px;top:66px;width:276px;padding:32px 20px 24px;box-sizing:border-box;background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 37px,rgba(70,110,160,.28) 37px 38px),linear-gradient(170deg,#fdf3c4 0%,#f6e7a6 78%,#e9d88e 100%);background-position:0 26px,0 0;transform:rotate(-2deg);box-shadow:0 1px 1px rgba(27,25,22,.25),4px 12px 14px -6px rgba(27,25,22,.45);border-radius:1px 1px 14px 2px / 1px 1px 3px 2px;display:flex;flex-direction:column;pointer-events:none;font-family:var(--hand);color:#22324a}
+  #applOv .note::after{content:'';position:absolute;right:0;bottom:0;width:26px;height:26px;background:linear-gradient(315deg,rgba(27,25,22,.22) 0%,rgba(27,25,22,.08) 38%,rgba(255,255,255,.5) 50%,rgba(0,0,0,0) 51%)}
+  #applOv .note .mg{position:absolute;left:50%;top:-9px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0604a 0%,#b8442b 55%,#8f3220 100%);box-shadow:0 3px 3px rgba(27,25,22,.45)}
+  #applOv .note .tt{font-size:38px;line-height:38px;white-space:nowrap;margin-bottom:38px} #applOv .note .l{font-size:27px;line-height:38px}
+  #applOv .stk{position:absolute;left:0;top:0;background:#f3ecdc;box-shadow:0 2px 3px rgba(27,25,22,.45);cursor:grab;touch-action:none;pointer-events:auto;outline:none;z-index:5}
+  #applOv .stk.hov{box-shadow:0 8px 12px rgba(27,25,22,.38);z-index:10} #applOv .stk.drag{box-shadow:0 22px 28px rgba(27,25,22,.4);cursor:grabbing;z-index:20}
+  #applOv .stk:focus-visible{box-shadow:0 0 0 3px #f3ecdc,0 0 0 5px #24507f}
+  #applOv .stk::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;mix-blend-mode:multiply;opacity:.3;background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.85%22 numOctaves=%222%22 stitchTiles=%22stitch%22/%3E%3CfeColorMatrix values=%220 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22/%3E%3C/svg%3E')}
+  #applOv .stk>div{position:absolute;inset:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+  #applOv .stk .d{font-family:var(--disp);line-height:1} #applOv .stk .s{font-family:var(--sm);font-weight:700}
+  body.applOn #title,body.applOn #sceneSel{opacity:0!important;pointer-events:none!important;transition:opacity .3s}
+  body.applOn #pplBox .fuda, body.applOn #pplBox .ptag:not(.pt){display:none}
+  body.applOn #aux, body.applOn #auxEn, body.applOn #capNote{opacity:0!important;pointer-events:none!important;transition:opacity .3s}
+  body[data-lang="en"] #applOv .note .l{font-size:24px;letter-spacing:-.2px}
+  @media (max-width:720px){ #pplBox .ptag.pt{padding:5px 8px 4px 9px} #pplBox .ptag.pt .kj,#pplBox .ptag.pt .kj svg{height:17px} #pplBox .ptag.pt .en{font-size:9.5px;letter-spacing:.06em;line-height:17px}
+    body.air #pplBox{display:flex} body.air #pplBox .fuda, body.air #pplBox .ptag:not(.pt){display:none} }   /* 手机の見取り図:家電の札だけ出す */
 </style>
 </head>
 <body>
 <div id="app"></div>
 <div id="hint"></div>
 <div id="pplBox" role="group" aria-label="尺度">
+  <div class="ptag pt pt-appl" id="applTag" role="button" tabindex="0" aria-expanded="false"><span class="kj" id="applKj"></span><span class="en" id="applEn"></span><i class="chev"></i></div>
   <div class="ptag"><span class="kj" id="pplKj"></span><span class="en">SCALE</span><span class="unit">(cm)</span></div>
   <div class="fuda" data-i="1" role="button"><img class="face" src="ppl/face_mio.webp" alt=""><span class="nm" data-k="mio"></span><span class="ht">165</span></div>
   <div class="fuda" data-i="0" role="button"><img class="face" src="ppl/face_hiro.webp" alt=""><span class="nm" data-k="hiro"></span><span class="ht">176</span></div>
@@ -441,7 +488,7 @@ const SNAP_IDLE  = 280;     // 停手多少毫秒后开始吸附到站位
 const SNAP_DAMP  = 0.085;   // 吸附柔和度
 const SNAP_VMAX  = 0.0035;
 const SNAP_RANGE_M = 0.9;   // 停手吸附只在离站位0.9m内生效;长走廊中段就地停驻,不劫持
-const LIGHT_GLB = { '503_day_opt2.glb':'m_day.glb', '503_dusk_opt2.glb':'m_dusk.glb', '503_andon_opt2.glb':'m_andon.glb', '503_ext_day_opt.glb':'m_ext_day.glb', '503_oboro_bed.glb':'m_oboro_bed.glb' };
+const LIGHT_GLB = { '503_day_opt2_w.glb':'m_day_w.glb', '503_dusk_opt2_w.glb':'m_dusk_w.glb', '503_andon_opt2_w.glb':'m_andon_w.glb', '503_ext_day_opt.glb':'m_ext_day.glb', '503_oboro_bed.glb':'m_oboro_bed.glb' };
 const FOV_BASE   = 50;      // 默认垂直FOV(≈22mm全幅)。各站位可用 fov: 单独指定
 const FOV_KICK   = 3.5;     // 快速滚动时的轻微广角呼吸(度)。0=关闭
 // 地空过渡(配方A:直拉+低头后置/前置)
@@ -858,20 +905,23 @@ const smoothS=x=>x*x*(3-2*x);
 let planK=0, planFrom=0, planFlight=null, planLast='', planSmall=false, planAir=false;
 const planOf = v => (v && v.label==='見取り図') ? 1 : 0;
 // 見取り図で家(+阳台)が画面のどこに来るかを測り、家をどれだけ右へ寄せるか(dx)と題箋の大きさ(--H)を決める:題箋が阳台に掛からない大きさ
-let fitDx=0, fitH=216, fitKey='', fitBox=null, fitBoxRoot=null; const _fitCam=new THREE.PerspectiveCamera(46, 1, 0.1, 40), _fp=new THREE.Vector3();
+let fitC=null, fitA=null; let fitDx=0, fitH=216, fitKey='', fitBox=null, fitBoxRoot=null; const _fitCam=new THREE.PerspectiveCamera(46, 1, 0.1, 40), _fp=new THREE.Vector3();
 function houseBox(){ if(!curRoot) return null; if(fitBoxRoot===curRoot) return fitBox;
   const bb=new THREE.Box3(); let n=0; curRoot.traverse(o=>{ if(o.isMesh && /外墙|墙壁顶端|阳台/.test(o.name)){ bb.expandByObject(o); n++; } });
   fitBoxRoot=curRoot; fitBox=n?bb:null; return fitBox; }
 function planFit(){
-  const w=innerWidth, h=innerHeight, key=w+'|'+h+'|'+(curRoot?curRoot.uuid:'-'); if(key===fitKey) return; fitKey=key;
+  const w=innerWidth, h=innerHeight, fr=(typeof applMode!=='undefined' && applMode), key=w+'|'+h+'|'+(curRoot?curRoot.uuid:'-')+'|'+(fr?1:0); if(key===fitKey) return; fitKey=key; fitA=null;
   const bb=houseBox(), v=V('全体','見取り図'); const sel=document.getElementById('sceneSel'), rail=document.getElementById('rail');
   if(bb && v){
     _fitCam.aspect=w/h; _fitCam.fov=fovOf(v); _fitCam.position.copy(v.pos); _fitCam.up.set(0,0,-1); _fitCam.lookAt(v.tgt); _fitCam.updateMatrixWorld(); _fitCam.updateProjectionMatrix();
-    let x0=Infinity, x1=-Infinity;
-    for(const x of [bb.min.x,bb.max.x]) for(const z of [bb.min.z,bb.max.z]) for(const y of [bb.min.y, Math.min(bb.max.y, bb.min.y+1.2)]){ _fp.set(x,y,z).project(_fitCam); const px=(_fp.x+1)/2*w; x0=Math.min(x0,px); x1=Math.max(x1,px); }
+    let x0=Infinity, x1=-Infinity, y0=Infinity, y1=-Infinity;
+    for(const x of [bb.min.x,bb.max.x]) for(const z of [bb.min.z,bb.max.z]) for(const y of [bb.min.y, Math.min(bb.max.y, bb.min.y+1.2)]){ _fp.set(x,y,z).project(_fitCam); const px=(_fp.x+1)/2*w, py=(1-_fp.y)/2*h; x0=Math.min(x0,px); x1=Math.max(x1,px); y0=Math.min(y0,py); y1=Math.max(y1,py); }
     const selL=sel?sel.getBoundingClientRect().left:w-120;
     fitDx=Math.min(300, Math.max(0, selL-24-x1));                                   // 家の右端が境選択の 24px 手前まで
     fitH=Math.min(380, Math.max(170, (x0+fitDx-24-12)/0.77));                        // 枠の幅 0.77H が、阳台の左 12px までに収まる
+    if(fr){ const LY=applLay(), rT=rail?rail.getBoundingClientRect().top:h-80;          // 12/06 家電の画面:家を冷蔵庫の右(手机は下)の空きに収める
+      const ax0=LY.top?10:LY.r+16, ax1=LY.top?w-10:Math.max(LY.r+220, selL-24), ay0=LY.top?LY.b+6:16, ay1=rT-10, s2=Math.min(1.25, (ax1-ax0)/(x1-x0), (ay1-ay0)/(y1-y0));
+      fitA=[s2, (x0+x1)/2*s2-(ax0+ax1)/2, (y0+y1)/2*s2-(ay0+ay1)/2]; }
     if(w<=720) fitH=Math.min(fitH, Math.max(120, 0.17*h));                                // 手机:上に小さく(家は縦画面では真ん中に小さく映るので重ならない)
   } else if(w<=720) fitH=Math.min(200, Math.max(140, 0.26*h));
   const railT=rail?rail.getBoundingClientRect().top:h-80;
@@ -887,11 +937,13 @@ function stepPlanShift(){
   if(sm!==planSmall){ planSmall=sm; titleEl.classList.toggle('small', sm); document.body.classList.toggle('bird', sm); }
   { const air=!!(dest && dest.appr==='AIR'); if(air!==planAir){ planAir=air; document.body.classList.toggle('air', air); } }
   if(planK>1e-3) planFit();
-  const dx = planK>1e-3 ? fitDx*planK : 0;
-  const key = dx>0 ? innerWidth+'|'+innerHeight+'|'+dx.toFixed(1) : '';
+  const tg=(typeof applMode!=='undefined' && applMode && fitA) ? fitA : [1,-fitDx,0];
+  if(fitC===null || !(planK>0.999)) fitC=tg.slice(); else { for(let i=0;i<3;i++) fitC[i]+=(tg[i]-fitC[i])*0.16; if(Math.abs(tg[1]-fitC[1])<0.3 && Math.abs(tg[2]-fitC[2])<0.3) fitC=tg.slice(); }   // 家電の画面の開け閉め:家を滑らせる
+  const pk=planK>1e-3?planK:0, sc=1+(fitC[0]-1)*pk, ox=fitC[1]*pk, oy=fitC[2]*pk, has=pk>0 && (Math.abs(sc-1)>1e-4 || Math.abs(ox)>0.05 || Math.abs(oy)>0.05);
+  const key = has ? innerWidth+'|'+innerHeight+'|'+sc.toFixed(4)+'|'+ox.toFixed(1)+'|'+oy.toFixed(1) : '';
   if(key===planLast) return;
   planLast=key;
-  if(dx>0) camera.setViewOffset(innerWidth, innerHeight, -dx, 0, innerWidth, innerHeight); else camera.clearViewOffset();
+  if(has) camera.setViewOffset(innerWidth*sc, innerHeight*sc, ox, oy, innerWidth, innerHeight); else camera.clearViewOffset();
   camera.updateProjectionMatrix();
 }
 const _gs0=new THREE.Spherical(), _gs1=new THREE.Spherical(), _gv=new THREE.Vector3();
@@ -1297,7 +1349,7 @@ function updateTags(){
 // ============ 五境(陰翳礼讃):場面選択器 + 一境一句 ============
 // 明のみ焼き込み済み。他四境は焼き上がり次第 glb を差し込み、風の幕で切替(下のscaffold)
 const SCENES=[
-  { id:'mei',   kj:'明',   rj:'mei',    glb:'503_day_opt2.glb', ink:'dark',      // 広重「日本橋 朝之景」:藍の一文字、紙色、地平線に朝焼けの紅
+  { id:'mei',   kj:'明',   rj:'mei',    glb:'503_day_opt2_w.glb', ink:'dark',      // 広重「日本橋 朝之景」:藍の一文字、紙色、地平線に朝焼けの紅
     sky:{stops:[['#24426e',0],['#4f6f96',6],['#b9c4c8',14],['#efe6d0',24],['#f2e7d2',58],['#f0c7a4',72],['#e9a27c',82],['#f1dcc4',100]]},
     title:'帳を開いて、朝の光',
     quote:'ひさかたの光のどけき春の日に', src:'——『古今和歌集』　紀友則' },
@@ -1309,11 +1361,11 @@ const SCENES=[
     sky:{stops:[['#191c20',0],['#272d33',10],['#414a51',26],['#67737a',44],['#8a9598',56],['#5e7083',74],['#3a5673',90],['#2d4660',100]]},
     title:'帳を閉ざして、昼も安眠',
     quote:'美は物体にあらず、物と物との作り出す陰翳のあやにあり', src:'——『陰翳礼讃』　谷崎潤一郎' },
-  { id:'yubae', kj:'夕映', rj:'yūbae',  glb:'503_dusk_opt2.glb', ink:'dark',     // 国芳「東都名所」の暮色:焦げ茶から朱、黄白、地平線は鈍い藍
+  { id:'yubae', kj:'夕映', rj:'yūbae',  glb:'503_dusk_opt2_w.glb', ink:'dark',     // 国芳「東都名所」の暮色:焦げ茶から朱、黄白、地平線は鈍い藍
     sky:{stops:[['#5a3a2e',0],['#a3553a',14],['#d99a6c',34],['#eed9bb',55],['#c7cbbf',75],['#6f8a99',100]]},
     title:'帳を開いて、夕日の彩り',
     quote:'秋は夕暮れ。夕日のさして山の端いと近うなりたるに', src:'——『枕草子』　清少納言' },
-  { id:'andon', kj:'行灯', rj:'andon',  glb:'503_andon_opt2.glb', ink:'light',                   // 国芳「東都三ツ股の図」:墨の夜、足元に行灯の灯り
+  { id:'andon', kj:'行灯', rj:'andon',  glb:'503_andon_opt2_w.glb', ink:'light',                   // 国芳「東都三ツ股の図」:墨の夜、足元に行灯の灯り
     sky:{stops:[['#0b0b0d',0],['#1a1b1f',30],['#2b2c31',60],['#2e2621',85],['#1a1512',100]], glow:[168/255,116/255,47/255,0.6], mica:1.0},   // 黒雲母摺:雲母の粒と、斜めに一筋の艶
     ext:{ glb:'503_ext_day_opt.glb',                                           // 外側 14 件は白天版を底色にして、ブラウザで照らす
           names:['阳台_Baked','阳台围栏_Baked','阳台窗户1窗框_Baked','阳台窗户2窗框_Baked','墙壁顶端_Baked','外墙_Baked','东外墙_Baked','西外墙_Baked','西外墙朝东侧_Baked','北外墙1_Baked','北外墙2_Baked','北外墙3_Baked','南外墙_Baked','客厅窗户外框_Baked'],
@@ -1325,18 +1377,15 @@ const SCENES=[
     quote:'燈火の影にかがよふうつせみの妹が笑まひし面影に見ゆ', src:'——『万葉集』' },
 ];
 if(IS_LIGHT) for(const sc of SCENES){ if(sc.glb && LIGHT_GLB[sc.glb]) sc.glb=LIGHT_GLB[sc.glb]; if(sc.ext && LIGHT_GLB[sc.ext.glb]) sc.ext.glb=LIGHT_GLB[sc.ext.glb]; }   // 手机:軽い glb(最初の境を読む前に差し替える。以前は読み始めた後にあって、開場だけ PC 用の 52MB を読んでいた)
-// ============ .glb の置き場:サイト(Vercel)では Vercel Blob。README.md 参照 ============
-// 空文字 = このページと同じフォルダ(ローカル開発。.glb は .gitignore 済みでリポジトリには入らない)。
-// ?glb=local で本番でも同じフォルダから読む / ?glb=blob で localhost でも Blob から読む(切り分け用)
-const GLB_BLOB = 'https://eceswp3f8qtojgsf.public.blob.vercel-storage.com/3d/natural-living/';   // Vercel Blob ストア k3v-3d(popochi・public・hnd1)
+const GLB_BLOB = 'https://eceswp3f8qtojgsf.public.blob.vercel-storage.com/3d/natural-living/';   // Vercel Blob ストア k3v-3d(popochi・public・hnd1)。.glb と .bin はここ(git には入れない)
 const GLB_BASE = /[?&]glb=blob/.test(location.search) ? GLB_BLOB : (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /[?&]glb=local/.test(location.search)) ? '' : GLB_BLOB;   // ?glb=blob で localhost からも Blob を試せる
-if(GLB_BASE) for(const sc of SCENES){ if(sc.glb) sc.glb=GLB_BASE+sc.glb; if(sc.ext && sc.ext.glb) sc.ext.glb=GLB_BASE+sc.ext.glb; }
+// sc.glb は B_SMALL / B_PACK の鍵なので名前のまま。取りに行く所(fetchBuf・先読み・getPack)でだけ GLB_BASE を付ける
 // ============ 四か国語(日本語・English・简体・繁體):表示だけを差し替える。内部の名前(視点・部屋・姿勢の id)は日本語のまま ============
 const LANGS={
  ja:{ label:'日本語',
   hintEnter:'TAP A ROOM TO ENTER<br>部屋を選んでください', hintWalk:'DRAG TO LOOK · SCROLL TO WALK<br>ドラッグで見回す · スクロールで歩く', hintTouch:'一本指で見回す · 二本指で歩く',
   loadQ:'家居のつきづきしく、あらまほしきこそ、<br>仮の宿りとは思へど、興あるものなれ', loadA:'——『徒然草』　兼好法師',
-  soon:'支度中', prep:'支度中', bedlab:'寝室', guide:{h:'見かた', a:['指でなでて、見回す','DRAG TO LOOK'], b:['二本指で、歩く','TWO FINGERS TO WALK'], c:['下の札で、部屋へ','TAP A ROOM BELOW'], ft:'タップで閉じる', tap:'部屋をタップして入る'}, bedtag:'寝室', slit:'帳の隙間', noteSoon:'— この景は支度中 · COMING SOON —', notePrep:'— 支度中 {p}% —', noteFail:'— 読み込み失敗 —',
+  soon:'支度中', prep:'支度中', bedlab:'寝室', guideD:{a:['ドラッグで、見回す','DRAG TO LOOK'], b:['スクロールで、歩く','SCROLL TO WALK'], c:['下の部屋名で、部屋へ','CLICK A ROOM NAME BELOW'], ft:'クリックで閉じる', tap:'部屋をクリックして入る'}, guide:{h:'見かた', a:['指でなでて、見回す','DRAG TO LOOK'], b:['二本指で、歩く','TWO FINGERS TO WALK'], c:['下の札で、部屋へ','TAP A ROOM BELOW'], ft:'タップで閉じる', tap:'部屋をタップして入る'}, bedtag:'寝室', slit:'帳の隙間', noteSoon:'— この景は支度中 · COMING SOON —', notePrep:'— 支度中 {p}% —', noteFail:'— 読み込み失敗 —',
   groups:{'玄関':['玄関','ENTRY'],'リビング':['リビング','LIVING·KITCHEN'],'寝室':['寝室','BEDROOM'],'トイレ':['トイレ','WC'],'洗面・浴室':['洗面・浴室','BATH'],'全体':['全体','PLAN']},
   views:{},
   tags:{'玄関':['玄関','ENTRY'],'リビング':['リビング','LIVING'],'キッチン':['キッチン','KITCHEN'],'寝室':['寝室','BEDROOM'],'トイレ':['トイレ','WC'],'洗面所':['洗面所','LAUNDRY'],'浴室':['浴室','BATH']},
@@ -1347,7 +1396,7 @@ const LANGS={
  en:{ label:'English',
   hintEnter:'TAP A ROOM TO ENTER', hintWalk:'DRAG TO LOOK · SCROLL TO WALK', hintTouch:'ONE FINGER TO LOOK · TWO FINGERS TO WALK',
   loadQ:'A house that suits its master, just as one would wish —<br>though we know it is but a passing lodging — is a delight.', loadA:'— Essays in Idleness, Yoshida Kenkō',
-  soon:'coming soon', prep:'Preparing', bedlab:'bedroom', guide:{h:'HOW TO LOOK AROUND', a:['Drag with one finger to look around',''], b:['Two fingers to walk',''], c:['Tap a room tag below',''], ft:'TAP TO CLOSE', tap:'Tap a room to enter'}, bedtag:'bedroom', slit:'curtain gap', noteSoon:'— THIS SCENE IS COMING SOON —', notePrep:'— loading {p}% —', noteFail:'— failed to load —',
+  soon:'coming soon', prep:'Preparing', bedlab:'bedroom', guideD:{a:['Drag to look around',''], b:['Scroll to walk',''], c:['Click a room name below',''], ft:'CLICK TO CLOSE', tap:'Click a room to enter'}, guide:{h:'HOW TO LOOK AROUND', a:['Drag with one finger to look around',''], b:['Two fingers to walk',''], c:['Tap a room tag below',''], ft:'TAP TO CLOSE', tap:'Tap a room to enter'}, bedtag:'bedroom', slit:'curtain gap', noteSoon:'— THIS SCENE IS COMING SOON —', notePrep:'— loading {p}% —', noteFail:'— failed to load —',
   groups:{'玄関':['Entry','玄関'],'リビング':['Living · Kitchen','リビング'],'寝室':['Bedroom','寝室'],'トイレ':['WC','トイレ'],'洗面・浴室':['Bath','洗面・浴室'],'全体':['Plan','全体']},
   views:{'入口から':'From the entrance','全景':'Overview','ソファから':'From the sofa','キッチン側':'Kitchen side','キッチン':'Kitchen','窓辺から':'By the window','ベッドサイド':'Bedside','枕元から':'From the pillow','トイレ':'WC','洗面所':'Washroom','浴室をのぞく':'Looking into the bath','浴室の中':'In the bath','見取り図':'Floor plan','鳥瞰':"Bird's-eye view"},
   tags:{'玄関':['Entry','玄関'],'リビング':['Living','リビング'],'キッチン':['Kitchen','キッチン'],'寝室':['Bedroom','寝室'],'トイレ':['WC','トイレ'],'洗面所':['Laundry','洗面所'],'浴室':['Bath','浴室']},
@@ -1363,7 +1412,7 @@ const LANGS={
  zh:{ label:'简体',
   hintEnter:'TAP A ROOM TO ENTER<br>点选房间进入', hintWalk:'DRAG TO LOOK · SCROLL TO WALK<br>拖动环视 · 滚动行走', hintTouch:'单指拖动环视 · 双指上下滑动行走',
   loadQ:'居所称心合意，<br>虽知不过是暂时的寄身之处，亦是一件乐事', loadA:'——徒然草　兼好法师',
-  soon:'准备中', prep:'准备中', bedlab:'卧室', guide:{h:'看法', a:['单指拖动，环顾四周','DRAG TO LOOK'], b:['双指拖动，向前行走','TWO FINGERS TO WALK'], c:['点下方纸签，去往房间','TAP A ROOM BELOW'], ft:'点击关闭', tap:'点一下房间进入'}, bedtag:'卧室', slit:'帘缝', noteSoon:'— 此景准备中 · COMING SOON —', notePrep:'— 加载中 {p}% —', noteFail:'— 加载失败 —',
+  soon:'准备中', prep:'准备中', bedlab:'卧室', guideD:{a:['按住拖动，环顾四周','DRAG TO LOOK'], b:['滚动滚轮，向前行走','SCROLL TO WALK'], c:['点下方的房间名，去往房间','CLICK A ROOM NAME BELOW'], ft:'点击关闭', tap:'点击房间进入'}, guide:{h:'看法', a:['单指拖动，环顾四周','DRAG TO LOOK'], b:['双指拖动，向前行走','TWO FINGERS TO WALK'], c:['点下方纸签，去往房间','TAP A ROOM BELOW'], ft:'点击关闭', tap:'点一下房间进入'}, bedtag:'卧室', slit:'帘缝', noteSoon:'— 此景准备中 · COMING SOON —', notePrep:'— 加载中 {p}% —', noteFail:'— 加载失败 —',
   groups:{'玄関':['玄关','ENTRY'],'リビング':['客厅 · 厨房','LIVING·KITCHEN'],'寝室':['卧室','BEDROOM'],'トイレ':['卫生间','WC'],'洗面・浴室':['盥洗 · 浴室','BATH'],'全体':['平面图','PLAN']},
   views:{'入口から':'从入口','全景':'全景','ソファから':'从沙发','キッチン側':'厨房一侧','キッチン':'厨房','窓辺から':'从窗边','ベッドサイド':'床边','枕元から':'从枕边','トイレ':'卫生间','洗面所':'盥洗室','浴室をのぞく':'望向浴室','浴室の中':'浴室内','見取り図':'平面图','鳥瞰':'鸟瞰'},
   tags:{'玄関':['玄关','ENTRY'],'リビング':['客厅','LIVING'],'キッチン':['厨房','KITCHEN'],'寝室':['卧室','BEDROOM'],'トイレ':['卫生间','WC'],'洗面所':['盥洗室','LAUNDRY'],'浴室':['浴室','BATH']},
@@ -1378,7 +1427,7 @@ const LANGS={
  zt:{ label:'繁體',
   hintEnter:'TAP A ROOM TO ENTER<br>點選房間進入', hintWalk:'DRAG TO LOOK · SCROLL TO WALK<br>拖曳環視 · 捲動行走', hintTouch:'單指拖曳環視 · 雙指上下滑動行走',
   loadQ:'居所稱心合意，<br>雖知不過是暫時的寄身之處，亦是一件樂事', loadA:'——徒然草　兼好法師',
-  soon:'準備中', prep:'準備中', bedlab:'臥室', guide:{h:'看法', a:['單指拖曳，環顧四周','DRAG TO LOOK'], b:['雙指拖曳，向前行走','TWO FINGERS TO WALK'], c:['點下方紙籤，前往房間','TAP A ROOM BELOW'], ft:'點擊關閉', tap:'點一下房間進入'}, bedtag:'臥室', slit:'簾縫', noteSoon:'— 此景準備中 · COMING SOON —', notePrep:'— 載入中 {p}% —', noteFail:'— 載入失敗 —',
+  soon:'準備中', prep:'準備中', bedlab:'臥室', guideD:{a:['按住拖曳，環顧四周','DRAG TO LOOK'], b:['滾動滾輪，向前行走','SCROLL TO WALK'], c:['點下方的房間名，前往房間','CLICK A ROOM NAME BELOW'], ft:'點擊關閉', tap:'點擊房間進入'}, guide:{h:'看法', a:['單指拖曳，環顧四周','DRAG TO LOOK'], b:['雙指拖曳，向前行走','TWO FINGERS TO WALK'], c:['點下方紙籤，前往房間','TAP A ROOM BELOW'], ft:'點擊關閉', tap:'點一下房間進入'}, bedtag:'臥室', slit:'簾縫', noteSoon:'— 此景準備中 · COMING SOON —', notePrep:'— 載入中 {p}% —', noteFail:'— 載入失敗 —',
   groups:{'玄関':['玄關','ENTRY'],'リビング':['客廳 · 廚房','LIVING·KITCHEN'],'寝室':['臥室','BEDROOM'],'トイレ':['廁所','WC'],'洗面・浴室':['盥洗 · 浴室','BATH'],'全体':['平面圖','PLAN']},
   views:{'入口から':'從入口','全景':'全景','ソファから':'從沙發','キッチン側':'廚房一側','キッチン':'廚房','窓辺から':'從窗邊','ベッドサイド':'床邊','枕元から':'從枕邊','トイレ':'廁所','洗面所':'盥洗室','浴室をのぞく':'望向浴室','浴室の中':'浴室內','見取り図':'平面圖','鳥瞰':'鳥瞰'},
   tags:{'玄関':['玄關','ENTRY'],'リビング':['客廳','LIVING'],'キッチン':['廚房','KITCHEN'],'寝室':['臥室','BEDROOM'],'トイレ':['廁所','WC'],'洗面所':['盥洗室','LAUNDRY'],'浴室':['浴室','BATH']},
@@ -1462,8 +1511,9 @@ function ldqWait(){ return new Promise(r=>{ const t0=performance.now(); const ti
     setTimeout(r, Math.max(0, ldqReadyAt-performance.now())); }; tick(); }); }
 function loadQuote(q){                                    // 読み込み画面の句:日本語・繁體は衡山、简体は志莽行书(すべて SVG)、英語は IM Fell の生文字。墨のにじみで
   if(lang==='en'){ const [a,b]=T('loadQ').split('<br>'); const src=T('loadA').replace(/^——/,'').replace(/　/g,' ');
+    q.style.writingMode='horizontal-tb'; q.style.whiteSpace='normal';   // 12/04:見せる印の .v が縦書きの共通クラス(.v{writing-mode:vertical-rl;nowrap})と同名 → 英語の句が縦一列・改行なしで画面外へ。英語だけ横書きに戻す(305 と同じ直し)
     q.innerHTML=`<div class="en">${bleedWords(a,0)} ${bleedWords(b,8)}<span class="s">${bleedWords(src,20)}</span></div>`; ldqShown(q); return; }
-  q.classList.remove('v'); ldqReadyAt=0;
+  q.style.writingMode=''; q.style.whiteSpace=''; q.classList.remove('v'); ldqReadyAt=0;
   const L=lang; auxSvg(`title/load_${L}.svg`).then(svg=>{ if(!svg || lang!==L || !q.isConnected) return; q.innerHTML=''; q.appendChild(svg); ldqShown(q); mark('quote '+svg.querySelectorAll('.bl').length+' glyphs'); });
 }
 function bleedSpans(txt, i0){ let i=i0; return [...txt].map(c=>c===' '?' ':`<span class="bl" style="--i:${i++}">${c}</span>`).join(''); }     // 一字ずつ
@@ -1561,19 +1611,19 @@ function norenDollySetup(){   // 遠景:視線の逆へ最大 NOREN_DOLLY m 後�
   dollyMax=d; norenDolly=d; norenBow=0;
 }
 async function swapScene(sc, prepared){   // 幕の向こうで:旧境を下ろし、(押した瞬間から裏で解析していた)新境を組む
-  disposeRoot();                                                     // 幕が覆った今、旧境を先に手放す(新境の貼図を上げる前に GPU の空きを作る)
+  mark('幕 閉じた'); disposeRoot();                                                     // 幕が覆った今、旧境を先に手放す(新境の貼図を上げる前に GPU の空きを作る)
   setSky(sc);
   let data=null;
   try{ data = prepared ? await prepared : null; if(!data) data = await loadSceneData(sc, prepNote); }
   catch(e){ console.error(e); capN.textContent=T('noteFail'); }
-  prepHide();
-  if(data){ try{ await warmTextures(data.texs); await buildScene(data); } catch(e){ console.error(e); capN.textContent=T('noteFail'); } }   // 貼図を GPU に上げてから組む
+  prepHide(); mark('切替 データ揃った');
+  if(data){ try{ await warmTextures(data.texs); mark('切替 貼図 GPU へ '+data.texs.length); await buildScene(data); mark('切替 組んだ'); } catch(e){ console.error(e); capN.textContent=T('noteFail'); } }   // 貼図を GPU に上げてから組む
   activeScene=sc; applyFades(curView?(curView.fade||[]):[],0,1);
   stepFades(performance.now()+50);                                   // 蓋の表示状態を今すぐ確定
   if(curRoot && data){                                               // 幕の向こうで:シェーダを編み、紙の影を焼く(開けてからの引っかかりを無くす)
     for(const tx of sceneTextures(scene)) renderer.initTexture(tx);   // 新しく作った材質(照らし直し等)の分
     if(renderer.compileAsync) await renderer.compileAsync(scene, camera); else renderer.compile(scene, camera);
-    await nextFrame(); bakePaperNow();
+    mark('切替 編んだ'); await nextFrame(); bakePaperNow(); await fullUpgrade(sc, IS_LIGHT?0:350); mark('切替 済み(幕を開ける)');
   }
 }
 function setScene(sc){
@@ -1588,13 +1638,14 @@ function setScene(sc){
   let prepared=null;
   const same = curRoot && activeScene.glb===sc.glb;    // 同じ glb(朧・陰翳 → 明):読み直さない
   if(noren && noren.play({ from:activeScene.kj, to:sc.kj,
-      onStart: ()=>{ if(same) return;
-        if(IS_LIGHT){ const bust=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?('?t='+Date.now()):''; const urls=[sc.glb].concat(sc.ext?[sc.ext.glb]:[]);   // 手机:取ってくるだけ。解析は旧境を下ろした後(swapScene)
+      onStart: ()=>{ mark('切替 押した '+sc.id); if(same) return;
+        if(IS_LIGHT && !(USE_B && B_SMALL[sc.glb])){ const bust=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?('?t='+Date.now()):''; const urls=[sc.glb].concat(sc.ext?[sc.ext.glb]:[]);   // 手机:取ってくるだけ。解析は旧境を下ろした後(swapScene)
           prepared=Promise.all(urls.map(u=>{ const k=u; let q=prefetched.get(k); if(!q){ q=fetchBuf(u+bust, u===sc.glb?prepNote:null); prefetched.set(k,q); q.catch(()=>prefetched.delete(k)); } return q; })).then(()=>null); prepared.catch(()=>{}); return; }
+        { const pre=preParsed.get(sc); if(pre){ preParsed.delete(sc); prepared=pre; mark('先に解いた分を使う'); return; } }
         prepared=nextFrame().then(()=>loadSceneData(sc, prepNote)); prepared.catch(()=>{}); },   // 押した瞬間から裏で読み始める(幕の最初の一コマを描いてから)
       onClosed: async()=>{ if(BED.on) bedOff(); if(same){ setSky(sc); activeScene=sc; if(typeof pplTint==='function') pplTint(); } else await swapScene(sc, prepared); norenDollySetup(); },   // 幕が画面を覆ったら入れ替え → 遠景に構える
       onDolly: (u,bow)=>{ norenDolly=dollyMax*(1-u); norenBow=bow; },  // 推進:遠景 → 元の視点(軽く頭を下げてくぐる)
-      onDone: ()=>{ norenDolly=0; norenBow=0; switching=false; prepHide(); document.body.classList.remove('noren'); scnCardShow(activeScene); } })) return;
+      onDone: ()=>{ mark('切替 幕が開き切った'); setTimeout(preParse, 1500); norenDolly=0; norenBow=0; switching=false; prepHide(); document.body.classList.remove('noren'); scnCardShow(activeScene); } })) return;
   document.body.classList.remove('noren');
   // 代替(WebGL2 なし等):压黑 → 卸旧境 → 装新境 → 亮起
   cutEl.style.transition='opacity 220ms'; cutEl.style.opacity=1;
@@ -1698,13 +1749,17 @@ const hintEl=document.getElementById('hint');
 // ---- 案内:見取り図の最初「部屋をタップして入る」/ 部屋に入った最初「見かた」。どちらも一度だけ(端末に覚える) ----
 const tapHintEl=document.getElementById('tapHint'), guideEl=document.getElementById('guide');
 const seenSet=new Set(); const seen=k=>seenSet.has(k), setSeen=k=>seenSet.add(k);   // 開くたびに出す(ページを開いている間だけ覚える)
-function guideLang(){ const g=T('guide'); if(!g) return; tapHintEl.querySelector('span').textContent=g.tap; guideEl.querySelector('h3').textContent=g.h;
+const GUIDE_MOUSE=['<rect x="16" y="7" width="12" height="20" rx="6"/><path d="M22 7v8M16 15h12"/><path d="M11 17H3M5.5 14.5L3 17l2.5 2.5"/><path d="M33 17h8M38.5 14.5L41 17l-2.5 2.5"/>',
+  '<rect x="16" y="11" width="12" height="20" rx="6"/><path d="M22 15v5"/><path d="M22 7V1.5M19.5 4L22 1.5 24.500 4"/>',
+  '<path d="M3 11h4M12 11h5M22 11h5M32 11h9"/><circle cx="9.500" cy="11" r="2.500"/><circle cx="19.500" cy="11" r="2.500"/><circle cx="29.500" cy="11" r="2.500"/><path d="M16 17h7"/><path d="M27 17l9 3.600-3.700 1.500 2.900 5.100-2.200 1.200-2.800-5.100-2.700 2.700z"/>'];
+if(!IS_TOUCH){ document.querySelectorAll('#guide .row svg').forEach((e,i)=>{ e.innerHTML=GUIDE_MOUSE[i]; }); tapHintEl.querySelector('svg').innerHTML='<rect x="6" y="3" width="10" height="16" rx="5"/><path d="M11 3v6M6 9h10"/>'; }   // 電脳:指の絵を鼠の絵に
+function guideLang(){ const g0=T('guide'); if(!g0) return; const g=IS_TOUCH ? g0 : Object.assign({}, g0, T('guideD')||{}); tapHintEl.querySelector('span').textContent=g.tap; guideEl.querySelector('h3').textContent=g.h;
   const rows=guideEl.querySelectorAll('.row'); [g.a,g.b,g.c].forEach((r,i)=>{ rows[i].querySelector('span').textContent=r[0]; rows[i].querySelector('small').textContent=r[1]; }); guideEl.querySelector('.ft').textContent=g.ft; }
-function tapHintShow(){ if(!IS_TOUCH || seen('503_tap1')) return; tapHintEl.classList.add('show'); requestAnimationFrame(()=>requestAnimationFrame(()=>{ if(tapHintEl.classList.contains('show')) tapHintEl.classList.add('vis'); })); }
+function tapHintShow(){ if(seen('503_tap1')) return; tapHintEl.classList.add('show'); requestAnimationFrame(()=>requestAnimationFrame(()=>{ if(tapHintEl.classList.contains('show')) tapHintEl.classList.add('vis'); })); }
 function tapHintDone(){ if(!tapHintEl.classList.contains('show')) return; setSeen('503_tap1'); tapHintEl.classList.remove('vis'); setTimeout(()=>tapHintEl.classList.remove('show'),700); }
 let guideTimer=0;
 function guideHide(){ clearTimeout(guideTimer); guideEl.classList.remove('vis'); setTimeout(()=>guideEl.classList.remove('show'),550); }
-function guideMaybe(){ if(!IS_TOUCH || seen('503_guide1')) return; setSeen('503_guide1');
+function guideMaybe(){ if(seen('503_guide1')) return; setSeen('503_guide1');
   setTimeout(()=>{ guideEl.classList.add('show'); requestAnimationFrame(()=>requestAnimationFrame(()=>{ if(guideEl.classList.contains('show')) guideEl.classList.add('vis'); })); guideTimer=setTimeout(guideHide, 5200); }, 700); }
 guideEl.addEventListener('pointerdown', e=>{ e.stopPropagation(); guideHide(); });
 // ---- 手机:場景に入った時の札(場景名と状態)。左上の題箋・句が出せない狭い画面だけ ----
@@ -1781,6 +1836,7 @@ function disposeNode(o){
     m.dispose(); }
 }
 function disposeRoot(){
+  if(typeof upgCancel==='function'){ upgCancel(); curGltf=null; }
   if(!curRoot) return;
   curRoot.traverse(disposeNode);
   scene.remove(curRoot); curRoot=null; glassMeshes=[];
@@ -1788,7 +1844,7 @@ function disposeRoot(){
   fadeReg.length=0;
 }
 const prefetched=new Map();                                   // 読み込み中/済みの glb(ファイル名 → Promise<ArrayBuffer>)。先読みの途中で押しても二度は落とさない
-const SCENE_CACHE='503-scenes-2';                                    // 境の glb の保管庫(手机:一度取った境は次から即、次に開いた時も即)。glb を差し替えたら番号を上げる(古い保管庫は捨てる)
+const SCENE_CACHE='503-scenes-w2';                                    // 境の glb の保管庫(手机:一度取った境は次から即、次に開いた時も即)。glb を差し替えたら番号を上げる(古い保管庫は捨てる)
 try{ if(typeof caches!=='undefined') caches.keys().then(ks=>ks.filter(k=>k.startsWith('503-scenes-') && k!==SCENE_CACHE).forEach(k=>caches.delete(k))).catch(()=>{}); }catch(e){}
 const canCache=()=>IS_LIGHT && typeof caches!=='undefined';   // https か localhost でだけ caches がある
 async function cacheGet(url){ try{ const c=await caches.open(SCENE_CACHE); const r=await c.match(url); return r||null; }catch(e){ return null; } }
@@ -1796,18 +1852,18 @@ async function cachePut(url, buf){ try{ const c=await caches.open(SCENE_CACHE); 
 let warmBusy=false;
 async function warmSceneCache(){                                     // 開場のあと:残りの境を一つずつ裏で保管庫へ(切替中は待つ)
   if(!canCache() || warmBusy) return; warmBusy=true;
-  const urls=[]; for(const sc of SCENES){ if(sc.glb && sc!==activeScene) urls.push(sc.glb); if(sc.ext&&sc.ext.glb) urls.push(sc.ext.glb); }
+  const urls=[]; for(const sc of SCENES){ if(sc.glb && sc!==activeScene) urls.push(bGlb(sc)); if(sc.ext&&sc.ext.glb) urls.push(sc.ext.glb); }
   for(const u of [...new Set(urls)]){
     while(switching) await new Promise(r=>setTimeout(r,800));
     if(await cacheGet(u)) continue;
-    try{ const r=await fetch(u); if(!r.ok) continue; const c=await caches.open(SCENE_CACHE); await c.put(u, r); mark('cached '+u); }catch(e){ console.warn('先読み失敗', u, e.message); break; }
+    try{ const r=await fetch(GLB_BASE+u); if(!r.ok) continue; const c=await caches.open(SCENE_CACHE); await c.put(u, r); mark('cached '+u); }catch(e){ console.warn('先読み失敗', u, e.message); break; }
   }
   warmBusy=false;
 }
 async function fetchBuf(url,onProgress){
   const key=url.split('?')[0];
   if(canCache() && /\.glb$/.test(key)){ const hit=await cacheGet(key); if(hit){ const b=await hit.arrayBuffer(); if(onProgress) onProgress(1); mark('from cache '+key.split('/').pop()); return b; } }
-  const r=await fetch(url); if(!r.ok) throw new Error('HTTP '+r.status+' '+url);
+  const r=await fetch(GLB_BASE+url); if(!r.ok) throw new Error('HTTP '+r.status+' '+url);
   const total=+r.headers.get('content-length')||0;
   if(!r.body||!total||!onProgress) return r.arrayBuffer();
   const reader=r.body.getReader(); const chunks=[]; let got=0; mark('fetch '+url.split('/').pop().split('?')[0]+' '+(total/1048576).toFixed(1)+'MB');
@@ -1825,9 +1881,10 @@ function loadGLB(url,onProgress){
   return p.then(buf=>new Promise((res,rej)=>loader.parse(buf,'',res,rej))).then(g=>{ mark('parsed '+key); return g; }).finally(()=>{ if(IS_LIGHT) prefetched.delete(key); }); }   // 手机:解析したら元データは捨てる
 async function prefetchScenes(){                             // 最初の境が映ったあと、残りの境を静かに先読みしておく(切替が読み込み待ちにならない)
   const bust=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?('?t='+Date.now()):'';
-  const urls=[]; for(const sc of SCENES){ if(sc.glb&&sc!==activeScene) urls.push(sc.glb); if(sc.ext&&sc.ext.glb) urls.push(sc.ext.glb); }
-  for(const u of urls){ if(prefetched.has(u)) continue;
+  const urls=[]; for(const sc of SCENES){ if(sc.glb&&sc!==activeScene) urls.push(bGlb(sc)); if(sc.ext&&sc.ext.glb) urls.push(sc.ext.glb); }
+  for(const u of [...new Set(urls)]){ if(prefetched.has(u)) continue;
     const p=fetchBuf(u+bust); prefetched.set(u,p); try{ await p; }catch(e){ prefetched.delete(u); } }
+  if(USE_B) for(const sc of SCENES){ if(sc!==activeScene && B_PACK[sc.glb]) try{ await getPack(B_PACK[sc.glb]); }catch(e){} }
   if(SCENES.some(s=>s.bed)) loadBedLm2();                                   // 寝室の二枚目の光照図も静かに
 }
 const nextFrame=()=>new Promise(r=>requestAnimationFrame(()=>r()));
@@ -1918,10 +1975,73 @@ function sceneTextures(root){   // 境の中の貼図を集める(GPU への先�
 }
 async function loadSceneData(sc, onProgress){   // 読み込み+解析だけ(幕が落ちている間に裏で進められる。旧境はまだ映ったまま)
   const bust=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?('?t='+Date.now()):'';   // 本地预览:每次刷新都重新读 glb,不吃缓存
-  const [gltf, ex, lm2] = await Promise.all([ loadGLB(sc.glb+bust, onProgress), sc.ext ? loadGLB(sc.ext.glb+bust).catch(e=>{ console.warn('外側(白天版)が読めない:', e); return null; }) : null,
+  const [gltf, ex, lm2] = await Promise.all([ loadGLB(bGlb(sc)+bust, onProgress).then(g=>{ if(USE_B && B_PACK[sc.glb]) getPack(B_PACK[sc.glb]).catch(()=>{}); return g; }), sc.ext ? loadGLB(sc.ext.glb+bust).catch(e=>{ console.warn('外側(白天版)が読めない:', e); return null; }) : null,
                                             sc.bed ? loadBedLm2() : null ]);   // 寝室:陰翳の光照図(二枚目)も
   return {sc, gltf, ex, lm2, texs:sceneTextures(gltf.scene).concat(ex?sceneTextures(ex.scene):[], lm2?Object.values(lm2):[])};
 }
+// ---- 12/06 草稿 B(電脑だけ):先に「形+小さな貼図」(503s_*.glb)で映し、見えている物から本来の貼図(503t_*.bin)へ。?old で元の読み方 ----
+const USE_B=!/[?&]old(&|=|$)/.test(location.search);
+const B_SMALL={'503_day_opt2_w.glb':'503s_day_w.glb','503_dusk_opt2_w.glb':'503s_dusk_w.glb','503_andon_opt2_w.glb':'503s_andon_w.glb', 'm_day_w.glb':'m503s_day_w.glb','m_dusk_w.glb':'m503s_dusk_w.glb','m_andon_w.glb':'m503s_andon_w.glb'};
+const B_PACK={'503_day_opt2_w.glb':'503t_day_w.bin','503_dusk_opt2_w.glb':'503t_dusk_w.bin','503_andon_opt2_w.glb':'503t_andon_w.bin', 'm_day_w.glb':'m503t_day_w.bin','m_dusk_w.glb':'m503t_dusk_w.bin','m_andon_w.glb':'m503t_andon_w.bin'};
+const bGlb=sc=>(USE_B && B_SMALL[sc.glb]) || sc.glb;
+let curGltf=null, upg=null; const packMem=new Map(), packDone=new Set();
+function getPack(u){ let p=packMem.get(u);
+  if(!p){ const bust=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?('?t='+Date.now()):'';
+    p=fetch(GLB_BASE+u+bust).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status+' '+u); return r.arrayBuffer(); }).then(buf=>{ const dv=new DataView(buf); if(dv.getUint32(0,true)!==0x4B505854) throw new Error('貼図の包みでない '+u); const jl=dv.getUint32(4,true);
+      packDone.add(u); return {J:JSON.parse(new TextDecoder().decode(new Uint8Array(buf,8,jl))), buf, bin:8+jl, url:u}; });
+    packMem.set(u,p); p.catch(()=>packMem.delete(u)); }
+  return p; }
+const B_KEYS=['map','emissiveMap','normalMap','roughnessMap','metalnessMap','aoMap','alphaMap','lightMap'];
+function upgPlan(pack){                                  // 画像の番号 → 今その絵を使っている材質の差し口と物
+  const J=curGltf.parser.json; if(pack.J.images.length!==J.images.length || pack.J.textures.length!==J.textures.length) return null;
+  const imgs=new Map();
+  curRoot.traverse(o=>{ if(!o.isMesh) return; for(const m of (Array.isArray(o.material)?o.material:[o.material])){ if(!m) continue;
+    for(const k of B_KEYS){ const t=m[k]; if(!t||!t.isTexture) continue; const a=curGltf.parser.associations.get(t); if(!a||a.textures==null) continue;
+      const jt=J.textures[a.textures], ex=jt.extensions&&jt.extensions.EXT_texture_webp, img=ex?ex.source:jt.source;
+      let e=imgs.get(img); if(!e){ e={src:t, slots:[], objs:new Set()}; imgs.set(img,e); } if(!e.slots.some(x=>x[0]===m&&x[1]===k)) e.slots.push([m,k]); e.objs.add(o); } } });
+  return imgs.size ? {imgs} : null; }
+function upgMake(pack, plan, img){ const im=pack.J.images[img], t=plan.imgs.get(img).src.clone();
+  return createImageBitmap(new Blob([new Uint8Array(pack.buf, pack.bin+im.o, im.l)],{type:im.mime||'image/webp'}), {premultiplyAlpha:'none', colorSpaceConversion:'none'}).then(bm=>{ t.source=new THREE.Source(bm); t.needsUpdate=true; return t; }); }
+function upgPriority(plan){                              // 画面に大きく映っている物の貼図から先に
+  camera.updateMatrixWorld(); const fr=new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+  const sp=new THREE.Sphere(), cp=camera.getWorldPosition(new THREE.Vector3()), out=[];
+  for(const [img,e] of plan.imgs){ let best=0;
+    for(const o of e.objs){ if(!o.geometry) continue; if(!o.geometry.boundingSphere) o.geometry.computeBoundingSphere(); sp.copy(o.geometry.boundingSphere).applyMatrix4(o.matrixWorld);
+      const d=Math.max(0.05, sp.center.distanceTo(cp)-sp.radius), a=(sp.radius/d)*(sp.radius/d); best=Math.max(best, (o.visible && fr.intersectsSphere(sp)) ? 1e3+a : a*1e-3); }
+    out.push([img,best]); }
+  return out.sort((a,b)=>b[1]-a[1]).map(x=>x[0]); }
+function upgWant(u,k){ for(let i=0;i<Math.min(k,u.order.length);i++){ const img=u.order[i]; if(!u.dec.has(img)){ const p=upgMake(u.pack, u.plan, img); p.catch(()=>{}); u.dec.set(img,p); } } }
+function upgOne(u, img, tex){ renderer.initTexture(tex); if(IS_LIGHT){ const im=tex.image; if(im && typeof im.close==='function' && im.width>0) im.close(); } const olds=new Set();
+  for(const [m,k] of u.plan.imgs.get(img).slots){ if(m[k] && m[k]!==tex) olds.add(m[k]); m[k]=tex; }
+  for(const t of olds) freeTex(t); u.dec.delete(img); u.n++; }
+function upgCancel(){ const u=upg; upg=null; if(!u) return; for(const p of u.dec.values()) p.then(t=>freeTex(t)).catch(()=>{}); u.dec.clear(); u.order.length=0; }
+async function upgRun(u){
+  while(u.order.length){ await nextFrame(); if(u!==upg) return;
+    if(u.view!==curView){ u.view=curView; const left=new Set(u.order); u.order=upgPriority(u.plan).filter(i=>left.has(i)); }     // 場所が変わったら、見えている物を先に並べ直す
+    upgWant(u, 6); const img=u.order[0]; let tex; try{ tex=await u.dec.get(img); }catch(e){ console.warn('貼図が解凍できない', img, e); u.order.shift(); u.dec.delete(img); continue; }
+    if(u!==upg) return; u.order.shift(); upgOne(u, img, tex); }
+  if(u!==upg) return; upg=null; mark('自検 '+u.pack.url+' 本来の貼図 '+u.n+'/'+u.total+' 仮のまま '+(u.total-u.n)); }
+async function fullUpgrade(sc, burst){                   // burst:幕の内で使ってよい時間(ms)。包みがまだ届いていなければ待たずに戻る
+  const url=B_PACK[sc.glb]; if(!USE_B || !url || !curGltf) return; const root=curRoot;
+  const go=async()=>{ const pack=await getPack(url); if(curRoot!==root || !curGltf) return null; const plan=upgPlan(pack); if(!plan){ mark('B 包みが形と合わない → 小さな貼図のまま(?old で元の読み方)'); return null; }
+    upgCancel(); const u={pack, plan, order:upgPriority(plan), dec:new Map(), n:0, total:plan.imgs.size, view:curView}; upg=u; mark('本来の貼図へ 始め '+u.total+' 枚'); return u; };
+  try{
+    if(!burst || !packDone.has(url)){ go().then(u=>{ if(u) upgRun(u); }).catch(e=>console.warn('本来の貼図が取れない', e)); return; }
+    const u=await go(); if(!u) return; upgWant(u, 28); const tA=performance.now(); let n=0;
+    while(u.order.length && performance.now()-tA<burst){ const img=u.order[0], left=burst-(performance.now()-tA);
+      const tex=await Promise.race([u.dec.get(img), new Promise(res=>setTimeout(()=>res(null), Math.max(0,left)))]).catch(()=>null); if(!tex || u!==upg) break; u.order.shift(); upgOne(u, img, tex); n++; upgWant(u, 6); }
+    mark('切替 B 幕の内に本来の貼図 '+n+' 枚'); if(u===upg) upgRun(u);
+  }catch(e){ console.warn('本来の貼図が取れない', e); } }
+// 12/06 草稿 b3(手机だけ):暇な間に、ほかの境の「形+小さな貼図」を先に解いておく。?nopre で止める
+const USE_PRE=USE_B && IS_LIGHT && !/[?&]nopre(&|=|$)/.test(location.search); const preParsed=new Map(); let preBusy=false;
+async function preParse(){ if(!USE_PRE || preBusy) return; preBusy=true;
+  try{ for(const sc of SCENES){ if(!B_SMALL[sc.glb] || preParsed.has(sc)) continue;
+      while(switching || upg || BED.on) await new Promise(r=>setTimeout(r,500));
+      if(sc.glb===activeScene.glb || preParsed.has(sc)) continue;
+      const t0=performance.now(), p=loadSceneData(sc); preParsed.set(sc,p); p.catch(()=>{});
+      try{ await p; mark('先に解いた '+sc.id+' '+(performance.now()-t0).toFixed(0)+'ms'); }catch(e){ preParsed.delete(sc); }
+      await new Promise(r=>setTimeout(r,1500)); } }
+  finally{ preBusy=false; } }
 async function warmTextures(texs){                 // 幕の向こうで:貼図をまとめて GPU へ(1 フレーム ~40ms ずつ。画面は幕が覆っているので引っかかっても見えない)
   for(let i=0;i<texs.length;){ const t0=performance.now(); while(i<texs.length && performance.now()-t0<40) renderer.initTexture(texs[i++]); await nextFrame(); }
 }
@@ -1970,16 +2090,16 @@ async function buildScene(data){
     }catch(e){ console.warn('外側(白天版)が読めない:', e); }
   }
   if(sc.bed && data.lm2) bedMixSetup(root, data.lm2);                        // 寝室:朧の材質に陰翳の光照図を差す
-  scene.add(root); curRoot=root; registerFades(root);
+  scene.add(root); curRoot=root; registerFades(root); curGltf=(USE_B && B_SMALL[sc.glb]) ? gltf : null;
   fitShadow(root);
   if(typeof pplRebuild==='function') pplRebuild();                          // 紙人形:家具の位置から置き直す(境ごとの明るさも)
   return root;
 }
 setSky(SCENES[0]);
-bootQuiet=ldqQuiet(); bootQuiet.then(()=>{ bootQuiet=null; });              // 開場だけ:句が出切るまで解析を待つ(取ってくるのは先に進む)
+if(IS_LIGHT || /[?&](old|quiet)(&|=|$)/.test(location.search)){ bootQuiet=ldqQuiet(); bootQuiet.then(()=>{ bootQuiet=null; }); }   // 12/06 B:電脑は句を待たずに解析へ              // 開場だけ:句が出切るまで解析を待つ(取ってくるのは先に進む)
 loadSceneData(SCENES[0], p=>{ document.getElementById('fill').style.width=(p*100).toFixed(0)+'%'; }).then(async data=>{
     mark('warm '+data.texs.length+' tex'); await warmTextures(data.texs); mark('warmed'); await buildScene(data); mark('built');   // 開場も同じ順:貼図を上げてから組む(最初の一コマで固まらない)
-    if(renderer.compileAsync) await renderer.compileAsync(scene, camera); mark('compiled');
+    if(renderer.compileAsync) await renderer.compileAsync(scene, camera); mark('compiled'); fullUpgrade(SCENES[0], 0);
 }).then(async()=>{
     // 洗手台镜子：塑料柜面板与玻璃共面，反射面只放面板上沿之上的真实玻璃区
     addMirror(0.300, 0.615, new THREE.Vector3(1.7345, 1.6245, 1.1616));
@@ -1991,9 +2111,9 @@ loadSceneData(SCENES[0], p=>{ document.getElementById('fill').style.width=(p*100
     const l=document.getElementById('loading');
     l.style.opacity=0; setTimeout(()=>l.remove(),1300); mark('loading hidden');
     setTimeout(()=>{ if(typeof scnCardShow==='function') scnCardShow(activeScene); if(typeof arrived==='function' && curView) arrived(curView); }, 1400);   // 「明」の札 → 札が散ったら見取り図の案内
-    if(!IS_LIGHT) setTimeout(prefetchScenes, 4000);
+    if(!IS_LIGHT) setTimeout(prefetchScenes, USE_B?1500:4000);
     setTimeout(pplPreload, 3000);                                          // 人形の絵(全部で 0.8MB)を先に GPU へ
-    if(IS_LIGHT) setTimeout(warmSceneCache, 6000);                         // 手机:残りの境を裏で保管庫へ                       // 手机:残りの境は先読みしない(記憶を食う)
+    if(IS_LIGHT) setTimeout(USE_PRE?preParse:warmSceneCache, USE_PRE?2500:6000);                         // 手机:残りの境を裏で保管庫へ                       // 手机:残りの境は先読みしない(記憶を食う)
 }).catch(err=>{ console.error(err); alert('加载失败：需通过本地服务器打开，见聊天说明'); });
 
 // ============ 检查模式(排查用):按 I 开关,点画面 → 左上角列出命中的前3个物体(名字/材质/距离) ============
@@ -2793,8 +2913,136 @@ addEventListener('keydown', e=>{                  // 位置合わせ:矢印=水�
 renderer.domElement.addEventListener('pointerdown', ()=>{ pplState.anim=null; });
 
 let pplBackCur=0, pplLiftCur=0; const _pbDir=new THREE.Vector3();
+// ============ 12/05 家電一覧(線索図) ============
+// 便箋の針は家の外の暗がり(見取り図 1342×748 の設計図から y=1.35 の面へ逆投影した世界座標)。家と一緒に動き、家が小さく描かれる画面では便箋も縮める
+const APPL=[                                          // 503:場所は boxes_day.json の箱の中心(IH は 305 と機種が違うので載せない)
+  { id:'washer',  at:[2.87,0.75,0.42], how:'appl/washer.html' },
+  { id:'cooker',  at:[1.61,1.24,2.28], how:'appl/cooker.html' },
+  { id:'toaster', at:[1.06,1.27,2.29], how:'appl/toaster.html' },
+  { id:'micro',   at:[0.59,1.52,2.17], how:'appl/micro.html' },
+].map(a=>({...a, P:new THREE.Vector3(...a.at)}));
+const BTN={"zh": "家电怎么用", "zt": "家電怎麼用", "ja": "家電の使い方", "en": "Appliance how-to"};
+const APPL_TX={
+  ja:{btn:[BTN.ja,''], go:'見に行く ›', how:'使い方を見る ›', back:'もどる', entry:'玄関 · ここから入る',
+      hob:['IHコンロ','キッチン'], cooker:['炊飯器','廊下奥の棚 · 上段'], toaster:['トースター','同じ棚 · 下段'], washer:['洗濯機','洗面所'], micro:['電子レンジ','ダイニングの棚']},
+  en:{btn:[BTN.en,''], go:'Take me there ›', how:'How to use ›', back:'Back', entry:'Entrance · start here',
+      hob:['IH hob','Kitchen'], cooker:['Rice cooker','Hall cabinet · top'], toaster:['Toaster oven','Hall cabinet · low'], washer:['Washer','Laundry'], micro:['Microwave','Dining · cabinet']},
+  zh:{btn:[BTN.zh,''], go:'去那里看看 ›', how:'怎么用 ›', back:'返回', entry:'玄关 · 从这里进门',
+      hob:['电磁炉','厨房 · 灶台'], cooker:['电饭煲','走廊尽头高柜 上层'], toaster:['烤箱','同一高柜 下层'], washer:['洗衣机','洗衣间'], micro:['微波炉','餐厅 · 柜子上']},
+  zt:{btn:[BTN.zt,''], go:'去那裡看看 ›', how:'怎麼用 ›', back:'返回', entry:'玄關 · 從這裡進門',
+      hob:['電磁爐','廚房 · 灶台'], cooker:['電飯煲','走廊盡頭高櫃 上層'], toaster:['烤箱','同一高櫃 下層'], washer:['洗衣機','洗衣間'], micro:['微波爐','餐廳 · 櫃子上']},
+};
+const applPlan=()=>V('全体','見取り図');
+let applMode=false, applSel=null, applT0=0, applKey='';
+const applOv=document.createElement('div'); applOv.id='applOv';
+applOv.innerHTML=`<div class="dk"></div><div class="mk"></div><div class="fr"><div class="ph"><img src="appl/fridge_side.jpg" alt="" draggable="false"></div><div class="note"><span class="mg"></span><span class="tt"></span><span class="l l1"></span><span class="l l2"></span></div></div>`;
+document.body.appendChild(applOv);
+const applFr=applOv.querySelector('.fr'), applMk=applOv.querySelector('.mk'), APPL_FACE=[104,52,400,838];
+// シール:形・色・置き場所は design_handoff_fridge_stickers/README.md の表のとおり(舞台 1600×900 の座標)
+const STK={ hob:{w:120,h:120,r:'50%',at:[215,420],tilt:-6,c:'#24507f'}, washer:{w:64,h:170,r:'8px',at:[356,450],tilt:4,c:'#e9a51e'}, cooker:{w:150,h:104,r:'10px',at:[205,560],tilt:-3,c:'#c8372b'},
+  toaster:{w:110,h:140,r:'8px',at:[340,640],tilt:5,c:'#4f4338'}, micro:{w:150,h:100,r:'6px',at:[208,716],tilt:-4,c:'#1f3f7a'} };
+const STK_HTML={
+  hob:`<div style="border-radius:50%;overflow:hidden;background:#f3ecdc;justify-content:flex-start;align-items:stretch"><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:2px"><span class="s t0" style="font-size:9px;letter-spacing:.2em;color:#b8442b"></span><span class="d" style="font-size:34px;color:#24507f">IH</span></div><div style="height:46px;background:#24507f;color:#f3ecdc;display:flex;flex-direction:column;align-items:center;padding-top:5px;box-sizing:border-box"><span class="d t1" style="font-size:17px;line-height:1.1"></span><span class="s t2" style="font-size:8px;letter-spacing:.15em"></span></div></div>`,
+  washer:`<div style="background:#e9a51e"><span class="d t0" style="writing-mode:vertical-rl;font-size:27px;letter-spacing:.04em;color:#2a211a"></span></div>`,
+  cooker:`<div style="border-radius:4px;background:#c8372b"><div style="width:118px;height:64px;border-radius:32px;background:#f3ecdc;display:flex;align-items:center;justify-content:center"><span class="d t0" style="font-size:30px;color:#4a3a2e"></span></div></div>`,
+  toaster:`<div style="border-radius:3px;background:#4f4338;color:#f3ecdc;gap:8px"><span class="s t0" style="font-size:9px;letter-spacing:.2em"></span><span class="d t1" style="font-size:36px"></span><span class="d t2" style="font-size:14px"></span></div>`,
+  micro:`<div style="background:#1f3f7a;color:#f3ecdc;gap:4px"><span class="d t0" style="font-size:40px"></span><span class="s t1" style="font-size:9px;letter-spacing:.3em"></span></div>` };
+const STK_TX={
+  ja:{note:['家電ハドコ？','① のせると、場所が出ます','② 押すと、使い方へ'], hob:['火ヲ使ワナイ','コンロ','台所用'], washer:['センタクキ'], cooker:['ごはん'], toaster:['コンガリ焼ケマス','焼','トースター'], micro:['チン','電子レンジ']},
+  en:{note:["WHERE'S WHAT?",'1. Hover to see where it is','2. Click for how to use it'], hob:['NO FLAME','STOVE','KITCHEN'], washer:['WASHER'], cooker:['RICE'], toaster:['GOLDEN BROWN','焼','TOASTER'], micro:['DING','MICROWAVE']},
+  zh:{note:['家电在哪儿？','① 悬停，看它在哪儿','② 点击，看怎么用'], hob:['不用明火','电磁炉','厨房用'], washer:['洗衣机'], cooker:['米饭'], toaster:['烤得金黄','烤','烤箱'], micro:['叮','微波炉']},
+  zt:{note:['家電在哪兒？','① 懸停，看它在哪兒','② 點擊，看怎麼用'], hob:['不用明火','電磁爐','廚房用'], washer:['洗衣機'], cooker:['米飯'], toaster:['烤得金黃','烤','烤箱'], micro:['叮','微波爐']} };
+// 指で触る画面には「のせる」が無い:一度目で場所、同じ一枚をもう一度で使い方
+const STK_TOUCH={ ja:['① 押すと、場所が出ます','② もう一度で、使い方へ'], en:['1. Tap to see where it is','2. Tap again for how to use it'], zh:['① 点一下，看它在哪儿','② 再点一下，看怎么用'], zt:['① 點一下，看它在哪兒','② 再點一下，看怎麼用'] };
+let applDragN=0, applTouchSel=null;
+for(const a of APPL){ const d=STK[a.id];
+  const el=document.createElement('div'); el.className='stk'; el.tabIndex=0; el.setAttribute('role','button'); el.innerHTML=STK_HTML[a.id];
+  Object.assign(el.style,{width:d.w+'px', height:d.h+'px', marginLeft:(-d.w/2)+'px', marginTop:(-d.h/2)+'px', borderRadius:d.r});
+  applFr.appendChild(el); a.el=el;
+  a.m={x:d.at[0],y:d.at[1],tx:d.at[0],ty:d.at[1],hx:d.at[0],hy:d.at[1],vx:0,vy:0,rot:d.tilt,vr:0,s:1,drag:false,hov:false,ox:0,oy:0,lx:0,dvx:0,sx:0,sy:0,mv:0};
+  a.ring=document.createElement('div'); a.ring.className='ring'; a.mini=document.createElement('div'); a.mini.className='mini';
+  Object.assign(a.mini.style,{width:d.w+'px', height:d.h+'px', marginLeft:(-d.w/2)+'px', marginTop:(-d.h/2)+'px', borderRadius:d.r, backgroundColor:d.c});
+  applMk.appendChild(a.ring); applMk.appendChild(a.mini);
+  const pt=e=>{ const r=applFr.getBoundingClientRect(), k=r.width/446; return [(e.clientX-r.left)/k, (e.clientY-r.top)/k]; }, m=a.m;
+  el.addEventListener('pointerenter',e=>{ if(e.pointerType==='mouse'){ m.hov=true; m.vr+=1.5; applSelect(a.id); } });
+  el.addEventListener('pointerleave',e=>{ if(e.pointerType==='mouse'){ m.hov=false; if(applSel===a.id && !m.drag) applSelect(null); } });
+  el.addEventListener('pointerdown',e=>{ e.preventDefault(); el.setPointerCapture(e.pointerId); const p=pt(e);
+    Object.assign(m,{drag:true, ox:p[0]-m.x, oy:p[1]-m.y, lx:p[0], dvx:0, sx:e.clientX, sy:e.clientY, mv:0, was:applSel===a.id}); applDragN++; applSelect(a.id); });
+  el.addEventListener('pointermove',e=>{ if(!m.drag) return; const p=pt(e); m.mv=Math.max(m.mv, Math.hypot(e.clientX-m.sx, e.clientY-m.sy)); if(m.mv<6) return;
+    m.dvx=p[0]-m.lx; m.lx=p[0]; m.ox*=0.86; m.oy*=0.86; m.x=p[0]-m.ox; m.y=p[1]-m.oy; });
+  const up=e=>{ if(!m.drag) return; m.drag=false; m.vx=0; m.vy=0; const F=APPL_FACE;
+    if(m.mv<6){                                                   // 押しただけ:マウスはすぐ使い方へ。指は一度目で場所、同じ一枚をもう一度で使い方へ
+      if(e.type==='pointerup'){ if(e.pointerType==='mouse' || applTouchSel===a.id){ applTouchSel=null; applGo(a); } else applTouchSel=a.id; }
+    } else if(m.x>F[0] && m.x<F[2] && m.y>F[1] && m.y<F[3]){ m.tx=m.hx=m.x; m.ty=m.hy=m.y; m.s=0.9; }
+    else { m.tx=m.hx; m.ty=m.hy; m.vr=9; }
+    if(e.pointerType==='mouse' && !m.hov && applSel===a.id) applSelect(null); };
+  el.addEventListener('pointerup',up); el.addEventListener('pointercancel',up);
+  el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); applGo(a); } });
+  el.addEventListener('focus',()=>applSelect(a.id)); el.addEventListener('blur',()=>{ if(applSel===a.id && !a.m.hov) applSelect(null); });
+}
+addEventListener('pointerdown',e=>{ if(applMode && applSel && !(e.target.closest && e.target.closest('#applOv .stk'))){ applTouchSel=null; applSelect(null); } });   // シールの外を押したら印を消す
+function applSelect(id){ applSel=id; applOv.classList.toggle('act', !!id); for(const a of APPL){ const on=a.id===id; a.el.classList.toggle('hov', on); a.ring.classList.toggle('on', on); a.mini.classList.toggle('on', on); } applKey=''; }
+const applBtn=document.getElementById('applTag');
+const tagKey=(el,f)=>el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); f(); } });
+function applPplFold(open){}                             // 503:人の札は CSS(body.applOn)で隠す
+const applToggle=()=>{ applMode?applClose():applOpen(); };
+applBtn.addEventListener('click', applToggle); tagKey(applBtn, applToggle);
+function applLang(){
+  const L=APPL_TX[document.body.dataset.lang]||APPL_TX.ja;
+  const lg=document.body.dataset.lang||'ja'; if(lg!=='en') uiSvg(`title/ui_appl_${lg}.svg`, document.getElementById('applKj')); document.getElementById('applEn').textContent=L.btn[0].toUpperCase();
+  const T=STK_TX[lg]||STK_TX.ja, nt=applOv.querySelector('.note'), N=(matchMedia('(hover:none)').matches && STK_TOUCH[lg]) ? [T.note[0], ...STK_TOUCH[lg]] : T.note; nt.querySelector('.tt').textContent=N[0]; nt.querySelector('.l1').textContent=N[1]; nt.querySelector('.l2').textContent=N[2];
+  for(const a of APPL){ T[a.id].forEach((t,i)=>{ const e=a.el.querySelector('.t'+i); if(e) e.textContent=t; }); a.el.setAttribute('aria-label',L[a.id][0]); }
+  applKey='';
+}
+new MutationObserver(applLang).observe(document.body,{attributes:true, attributeFilter:['data-lang']}); applLang();
+function applOpen(){
+  if(typeof BED!=='undefined' && BED.on) return;
+  applMode=true; applT0=performance.now(); document.body.classList.add('applOn'); applBtn.classList.add('open'); applBtn.setAttribute('aria-expanded','true'); applPplFold(false); applSelect(null); fitKey='';
+  const plan=applPlan(); if(curView!==plan || flight || cut) goView(plan);
+}
+function applClose(){ if(!applMode) return; applMode=false; document.body.classList.remove('applOn'); applBtn.classList.remove('open'); applBtn.setAttribute('aria-expanded','false'); applSelect(null); applTouchSel=null; applOv.classList.remove('on'); fitKey=''; }
+let applHowOn=false; const applHowEl=document.createElement('div'); applHowEl.id='applHow'; applHowEl.innerHTML='<iframe title="" allow="fullscreen"></iframe><button type="button"></button>'; document.body.appendChild(applHowEl);
+function applHowClose(){ if(!applHowOn) return; applHowOn=false; applHowEl.classList.remove('on'); applHowEl.querySelector('iframe').src='about:blank'; }
+function applHow(a){ const lg=document.body.dataset.lang||'ja', L=APPL_TX[lg]||APPL_TX.ja; applHowEl.querySelector('button').textContent=L.back; applHowEl.querySelector('iframe').src=a.how+'#lang='+lg; applHowEl.classList.add('on'); applHowOn=true; }
+applHowEl.querySelector('button').addEventListener('click', applHowClose);
+addEventListener('keydown',e=>{ if(e.key==='Escape' && applHowOn){ e.stopImmediatePropagation(); applHowClose(); } }, true);
+function applGo(a){ applHow(a); }
+addEventListener('keydown',e=>{ if(e.key==='Escape' && applMode) applClose(); });
+const _ap=new THREE.Vector3();
+const applScr=p=>{ _ap.copy(p).project(camera); return [(_ap.x*0.5+0.5)*innerWidth, (-_ap.y*0.5+0.5)*innerHeight]; };
+const applSag=(a,b,s)=>{ const L=Math.hypot(b[0]-a[0],b[1]-a[1]); return `M${a[0].toFixed(1)} ${a[1].toFixed(1)} Q${((a[0]+b[0])/2).toFixed(1)} ${((a[1]+b[1])/2+L*s).toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`; };
+const applRect=e=>{ if(!e) return null; const r=e.getBoundingClientRect(); return (r.width>2&&r.height>2)?[r.left,r.top,r.right,r.bottom]:null; };
+function updateAppl(){
+  applBtn.classList.toggle('dis', typeof BED!=='undefined' && !!BED.on);
+  if(!applMode){ if(applOv.classList.contains('on')) applOv.classList.remove('on'); return; }
+  const plan=applPlan();
+  if((flight && flight.dest!==plan) || (cut && cut.v!==plan)){ applClose(); return; }                 // 自分で別の所へ動いた
+  if(!flight && !cut && curView!==plan && performance.now()-applT0>1500){ applClose(); return; }        // 幕の最中などで見取り図へ行けなかった
+  const show = !flight && !cut && !switching && curView===plan;
+  if(applOv.classList.contains('on')!==show) applOv.classList.toggle('on', show);
+  if(!show) return;
+  const w=innerWidth, h=innerHeight, LY=applLay(), k=LY.k;
+  applFr.style.transform=`translate(${LY.x.toFixed(1)}px,${LY.y.toFixed(1)}px) scale(${k.toFixed(4)})`;
+  // シールの手ざわり(原型と同じばね)
+  for(const a of APPL){ const m=a.m, d=STK[a.id];
+    if(m.drag){ if(m.mv>=6){ m.vr=(m.vr+(Math.max(-22,Math.min(22,m.dvx*1.4))-m.rot)*0.2)*0.72; m.rot+=m.vr; m.dvx*=0.8; } }
+    else { const rt=d.tilt+(a.id===applSel?3:0); m.vx=(m.vx+(m.tx-m.x)*0.16)*0.68; m.vy=(m.vy+(m.ty-m.y)*0.16)*0.68; m.vr=(m.vr+(rt-m.rot)*0.14)*0.8; m.x+=m.vx; m.y+=m.vy; m.rot+=m.vr; m.s+=(1-m.s)*0.25; }
+    const lift=(m.drag&&m.mv>=6)?1.08:(a.id===applSel?1.05:m.s);
+    a.el.classList.toggle('drag', m.drag&&m.mv>=6);
+    a.el.style.transform=`translate(${m.x.toFixed(1)}px,${m.y.toFixed(1)}px) rotate(${m.rot.toFixed(2)}deg) scale(${lift.toFixed(3)})`; }
+  // 見取り図の上の印:家電の本当の場所を画面へ投影。炊飯器とトースターは同じ棚の上下で重なるので左右に並べる
+  const ms=Math.max(0.6, Math.min(1.15, k));
+  for(const a of APPL){ let [x,y]=applScr(a.P); const d=STK[a.id];
+    a.ring.style.left=x.toFixed(1)+'px'; a.ring.style.top=y.toFixed(1)+'px'; a.mini.style.left=x.toFixed(1)+'px'; a.mini.style.top=y.toFixed(1)+'px';
+    a.mini.style.transform=`rotate(${d.tilt}deg) scale(${(a.id===applSel?0.55:0.2)*ms})`; }
+}
+// 冷蔵庫の置き場所:横長の画面は左いっぱい、縦長の手机は上に置いて家はその下
+function applLay(){ const w=innerWidth, h=innerHeight, top=(w<=720 && h>w), k=top ? Math.min(0.54*h/900, (w-24)/446) : Math.min(h/900, 0.34*w/446);
+  return top ? {top, k, x:(w-446*k)/2, y:10, r:w, b:10+900*k} : {top, k, x:0, y:(h-900*k)/2, r:446*k, b:h}; }
+
 setLang(pickLang(), false);                                  // 保存した選択 → ブラウザの言語(読み込み画面の句もこの言語で)。UI が全部組み上がった所で
 renderer.setAnimationLoop((now) => {
+  if(applHowOn) return;
   if(DBG){ window.__fr=(window.__fr||0)+1; if(window.__fr===1||window.__fr%300===0) mark('frame '+window.__fr); }
   stepFlight(now);
   pplStep(now);
@@ -2806,6 +3054,7 @@ renderer.setAnimationLoop((now) => {
   computeLook();
   updateRailUI();
   updateTags();
+  updateAppl();
   const tf = camFov + Math.min(1, railSpeed/0.010)*FOV_KICK;   // 每站焦距+快走呼吸
   if(Math.abs(camera.fov-tf)>0.02){ camera.fov += (tf-camera.fov)*0.08; camera.updateProjectionMatrix(); }
   stepPlanShift();

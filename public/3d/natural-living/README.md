@@ -6,11 +6,15 @@ Blender → three.js の単体ページ。サイトからは ROOM 01 の帯の�
 
 ## .glb は Vercel Blob に置く（git には入れない）
 
-`.glb`（10 本・約 290 MB。PC 用 `503_*.glb`、手机用 `m_*.glb`）は `.gitignore` 済み。このフォルダの `.glb` は
-ローカル開発と再アップロード用の手元コピー。それ以外（index.html・noren.js・webp・title/・ppl/・bed_inei*/）は
-リポジトリに入れて Vercel から配信する。
+`.glb`・`.bin`（12/06 版・16 本・約 380 MB）は `.gitignore` 済み。PC は先に `503s_*_w.glb`（形＋小さな貼図）で映し、
+`503t_*_w.bin`（本来の貼図の包み）へ差し替える。手机は `m503s_*` / `m503t_*`。寝室（朧・陰翳）は `503_oboro_bed.glb`、
+行灯の外側は `503_ext_day_opt.glb`（手机は `m_*`）。このフォルダの `.glb`・`.bin` はローカル開発と再アップロード用の手元コピー。
+それ以外（index.html・noren.js・webp・title/・ppl/・appl/・bed_inei*/）はリポジトリに入れて Vercel から配信する。
 
-`index.html` の `GLB_BLOB` に Blob の URL（末尾 `/` あり）を書く。localhost と `?glb=local` の時はこのフォルダから読む（`?glb=blob` で localhost でも Blob から）。
+⚠️ `?old` と包みが合わない時の予備（`503_{day,dusk,andon}_opt2_w.glb`・`m_{day,dusk,andon}_w.glb`）は未受領で Blob にも無い。
+Blob に残っている旧版（`503_*_opt2.glb`・`m_{day,dusk,andon}.glb`）はもう参照されない
+
+`index.html` の `GLB_BLOB` に Blob の URL（末尾 `/` あり）を書く。`sc.glb` は名前のまま（`B_SMALL`/`B_PACK` の鍵）で、`fetch` する所でだけ `GLB_BASE` を付ける。localhost と `?glb=local` の時はこのフォルダから読む（`?glb=blob` で localhost でも Blob から）。
 
 ### アップロード（モデルを書き出し直した時も同じ）
 
@@ -23,14 +27,14 @@ cd public/3d/natural-living
 # .env.local には VERCEL_OIDC_TOKEN も入っている。両方あると CLI が拒否するので、読み書きトークンだけを渡す
 export BLOB_READ_WRITE_TOKEN="$(grep '^BLOB_READ_WRITE_TOKEN=' ../../../.env.local | cut -d= -f2- | tr -d '"')"
 unset VERCEL_OIDC_TOKEN BLOB_STORE_ID
-for f in *.glb; do
+for f in *.glb *.bin; do
   vercel blob put "$f" --access public --pathname "3d/natural-living/$f" \
     --allow-overwrite true --content-type model/gltf-binary --cache-control-max-age 86400
 done
 ```
 
 固定のパス（ランダムな接尾辞なし）なので、上書きしても URL は変わらない。手机は Cache API に保存するので、
-差し替えたら index.html の `SCENE_CACHE`（今は `503-scenes-2`） の版を上げる。
+差し替えたら index.html の `SCENE_CACHE`（今は `503-scenes-w2`） の版を上げる。
 
 ### 確認
 

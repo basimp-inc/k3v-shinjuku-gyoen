@@ -1,0 +1,1215 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 71973,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6,
+      "bufferView": 0,
+      "byteOffset": 143948
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 36,
+      "bufferView": 0,
+      "byteOffset": 143960
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6396,
+      "bufferView": 0,
+      "byteOffset": 144032
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1872,
+      "bufferView": 0,
+      "byteOffset": 156824
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 84,
+      "bufferView": 0,
+      "byteOffset": 160568
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 28068,
+      "bufferView": 0,
+      "byteOffset": 160736
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 648,
+      "bufferView": 0,
+      "byteOffset": 216872
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 708,
+      "bufferView": 0,
+      "byteOffset": 218168
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564,
+      "bufferView": 0,
+      "byteOffset": 219584
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 852,
+      "bufferView": 0,
+      "byteOffset": 220712
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 20951,
+      "max": [
+        32767,
+        21010,
+        29957
+      ],
+      "min": [
+        -32767,
+        -21010,
+        -29957
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 20951,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 20951,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 4,
+      "max": [
+        32767,
+        11468,
+        0
+      ],
+      "min": [
+        -32767,
+        -11468,
+        0
+      ],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 4,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 24,
+      "max": [
+        32767,
+        998,
+        2127
+      ],
+      "min": [
+        -32767,
+        -998,
+        -2127
+      ],
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 24,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 4456,
+      "max": [
+        32767,
+        8774,
+        3209
+      ],
+      "min": [
+        -32767,
+        -8774,
+        -3209
+      ],
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 4456,
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 4,
+      "max": [
+        32767,
+        5782,
+        0
+      ],
+      "min": [
+        -32767,
+        -5782,
+        0
+      ],
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 4,
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1248,
+      "max": [
+        32767,
+        393,
+        30457
+      ],
+      "min": [
+        -32767,
+        -393,
+        -30457
+      ],
+      "normalized": true,
+      "bufferView": 6,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1248,
+      "normalized": true,
+      "bufferView": 6,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 48,
+      "max": [
+        32767,
+        1872,
+        26749
+      ],
+      "min": [
+        -32767,
+        -1872,
+        -26749
+      ],
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 48,
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 24,
+      "max": [
+        32767,
+        253,
+        674
+      ],
+      "min": [
+        -32767,
+        -253,
+        -674
+      ],
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7753,
+      "max": [
+        10963,
+        31784,
+        32767
+      ],
+      "min": [
+        -10963,
+        -31784,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 9,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7753,
+      "normalized": true,
+      "bufferView": 9,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 240,
+      "max": [
+        32767,
+        31078,
+        32257
+      ],
+      "min": [
+        -32767,
+        -31078,
+        -32257
+      ],
+      "normalized": true,
+      "bufferView": 10,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 240,
+      "normalized": true,
+      "bufferView": 10,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 264,
+      "max": [
+        32767,
+        31527,
+        29169
+      ],
+      "min": [
+        -32767,
+        -31527,
+        -29169
+      ],
+      "normalized": true,
+      "bufferView": 11,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 264,
+      "normalized": true,
+      "bufferView": 11,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 235,
+      "max": [
+        32767,
+        31879,
+        8331
+      ],
+      "min": [
+        -32767,
+        -31879,
+        -8331
+      ],
+      "normalized": true,
+      "bufferView": 12,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 235,
+      "normalized": true,
+      "bufferView": 12,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 212,
+      "max": [
+        24924,
+        24143,
+        32767
+      ],
+      "min": [
+        -24924,
+        -24143,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 13,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 212,
+      "normalized": true,
+      "bufferView": 13,
+      "byteOffset": 8
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 222416,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 222416,
+      "byteLength": 419020,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 641436,
+      "byteLength": 64,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 641500,
+      "byteLength": 384,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 641884,
+      "byteLength": 71296,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 713180,
+      "byteLength": 48,
+      "byteStride": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 713228,
+      "byteLength": 19968,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 733196,
+      "byteLength": 768,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 733964,
+      "byteLength": 192,
+      "byteStride": 8,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 734156,
+      "byteLength": 124048,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 858204,
+      "byteLength": 3840,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 862044,
+      "byteLength": 4224,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 866268,
+      "byteLength": 3760,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 870028,
+      "byteLength": 3392,
+      "byteStride": 16,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    },
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 1,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "31_toaster_normal",
+      "mimeType": "image/webp",
+      "uri": "a0.webp"
+    },
+    {
+      "name": "31_toaster_base",
+      "mimeType": "image/webp",
+      "uri": "a1.webp"
+    },
+    {
+      "name": "31_toaster_metal-31_toaster_rough",
+      "mimeType": "image/webp",
+      "uri": "a2.webp"
+    },
+    {
+      "name": "toast31_panel",
+      "mimeType": "image/webp",
+      "uri": "a3.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "toaster.bin",
+      "byteLength": 873420
+    }
+  ],
+  "materials": [
+    {
+      "name": "31_toaster.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    },
+    {
+      "name": "toast31_glass.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.9100000262260437,
+          1
+        ],
+        "roughnessFactor": 0.029999999329447746,
+        "metallicFactor": 0
+      },
+      "extensions": {
+        "KHR_materials_transmission": {
+          "transmissionFactor": 1
+        }
+      }
+    },
+    {
+      "name": "toast31_handle.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.7900000214576721,
+          1
+        ],
+        "roughnessFactor": 0.30000001192092896
+      }
+    },
+    {
+      "name": "toast31_knob.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7200000286102295,
+          0.7200000286102295,
+          0.7149999737739563,
+          1
+        ],
+        "roughnessFactor": 0.36000001430511475,
+        "metallicFactor": 0.3499999940395355
+      }
+    },
+    {
+      "name": "31_toaster_panel.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.36000001430511475,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 3
+        }
+      }
+    },
+    {
+      "name": "toast31_rack.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6100000143051147,
+          1
+        ],
+        "roughnessFactor": 0.3199999928474426
+      }
+    },
+    {
+      "name": "toast31_tray.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7400000095367432,
+          0.7400000095367432,
+          0.7300000190734863,
+          1
+        ],
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0.3499999940395355
+      }
+    },
+    {
+      "name": "toast31_chrome.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8799999952316284,
+          0.8799999952316284,
+          0.8700000047683716,
+          1
+        ],
+        "roughnessFactor": 0.14000000059604645
+      }
+    },
+    {
+      "name": "n73_cord",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.01600000075995922,
+          0.01600000075995922,
+          0.017000000923871994,
+          1
+        ],
+        "roughnessFactor": 0.41999998688697815,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "n73_blade",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7400000095367432,
+          0.7300000190734863,
+          0.699999988079071,
+          1
+        ],
+        "roughnessFactor": 0.2800000011920929
+      }
+    },
+    {
+      "name": "n73_plug",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.019999999552965164,
+          0.019999999552965164,
+          0.020999999716877937,
+          1
+        ],
+        "roughnessFactor": 0.3400000035762787,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "n73_face_white",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.7799999713897705,
+          1
+        ],
+        "roughnessFactor": 0.44999998807907104,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "31_toaster.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 11,
+            "NORMAL": 12,
+            "TEXCOORD_0": 13
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__glass.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 14,
+            "NORMAL": 15
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__handle.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 16,
+            "NORMAL": 17
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 2
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__knobs.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__panel.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 20,
+            "TEXCOORD_0": 21,
+            "NORMAL": 15
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__rack.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 4
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__tray.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 5
+        }
+      ]
+    },
+    {
+      "name": "31_toaster__trim.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 26,
+            "NORMAL": 17
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 2
+        }
+      ]
+    },
+    {
+      "name": "C31_cord",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 27,
+            "NORMAL": 28
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 6
+        }
+      ]
+    },
+    {
+      "name": "C31_plug_blades.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 7
+        }
+      ]
+    },
+    {
+      "name": "C31_plug_body.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 31,
+            "NORMAL": 32
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 8
+        }
+      ]
+    },
+    {
+      "name": "C31_plug_face.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34
+          },
+          "mode": 4,
+          "material": 11,
+          "indices": 9
+        }
+      ]
+    },
+    {
+      "name": "C31_plug_relief",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 35,
+            "NORMAL": 36
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 10
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "31_toaster",
+      "translation": [
+        0.7259744091225355,
+        0.889469896641458,
+        0.9253260344228236
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.1753639578819295,
+        0.1753639578819275,
+        0.1753639578819295
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "31_toaster__glass",
+      "translation": [
+        0.7260000303527506,
+        0.9295000098645687,
+        0.7860156446695328
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.1500000059604662,
+        0.15000000596046448,
+        0.1500000059604662
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "31_toaster__handle",
+      "translation": [
+        0.7260000328858015,
+        0.9953592717647552,
+        0.7692400068044662
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.07549999654293146,
+        0.0754999965429306,
+        0.07549999654293146
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "31_toaster__knobs",
+      "translation": [
+        0.7266250347171287,
+        0.8330093901604414,
+        0.7654999793519561
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.06127499975264142,
+        0.061274999752640724,
+        0.06127499975264142
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "31_toaster__panel",
+      "translation": [
+        0.7255900271320553,
+        0.8333000112324953,
+        0.7700297533846698
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.14847999811172655,
+        0.14847999811172485,
+        0.14847999811172655
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "31_toaster__rack",
+      "translation": [
+        0.7260000109823544,
+        0.8917000070214272,
+        0.9142999798059464
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.13336569070816193,
+        0.1333656907081604,
+        0.13336569070816193
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "31_toaster__tray",
+      "translation": [
+        0.7315000153247588,
+        0.9013000093400478,
+        0.9100156471987426
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.12250000238418719,
+        0.12250000238418579,
+        0.12250000238418719
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "31_toaster__trim",
+      "translation": [
+        0.726000032182164,
+        0.8614500090479851,
+        0.7738999873399734
+      ],
+      "rotation": [
+        0,
+        0.9999999999999971,
+        0,
+        7.549790126404267e-8
+      ],
+      "scale": [
+        0.17488956451416215,
+        0.17488956451416016,
+        0.17488956451416215
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "C31_cord",
+      "translation": [
+        0.5605622231960297,
+        0.9363923072814941,
+        0.9874651730060577
+      ],
+      "scale": [
+        0.10597726702690125,
+        0.10597726702690125,
+        0.10597726702690125
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "C31_plug_blades",
+      "translation": [
+        0.591919869184494,
+        1.023642897605896,
+        0.837400496006012
+      ],
+      "scale": [
+        0.0088672935962677,
+        0.0088672935962677,
+        0.0088672935962677
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "C31_plug_body",
+      "translation": [
+        0.5866401195526123,
+        1.0192433595657349,
+        0.8582994341850281
+      ],
+      "scale": [
+        0.017609477043151855,
+        0.017609477043151855,
+        0.017609477043151855
+      ],
+      "mesh": 10
+    },
+    {
+      "name": "C31_plug_face",
+      "translation": [
+        0.590119612563285,
+        1.0221428232762264,
+        0.8445263644680381
+      ],
+      "scale": [
+        0.01136508584022522,
+        0.01136508584022522,
+        0.01136508584022522
+      ],
+      "mesh": 11
+    },
+    {
+      "name": "C31_plug_relief",
+      "translation": [
+        0.5825814604759216,
+        1.0159422159194946,
+        0.8766036331653595
+      ],
+      "scale": [
+        0.006317704916000366,
+        0.006317704916000366,
+        0.006317704916000366
+      ],
+      "mesh": 12
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_materials_transmission",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
