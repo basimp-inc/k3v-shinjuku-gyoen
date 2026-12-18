@@ -58,6 +58,21 @@ node scripts/photos/grade.mjs "#8F6743" --gamma 0.95   # イラストの採色�
 | Before（7枚） | 50.8 〜 58.2 | 13 〜 85 | 0 〜 12.8% | −0.7 〜 +1.8 |
 | After（7枚） | 55.4 〜 56.2 | 15 〜 42 | 0 〜 0.8% | +2.5 〜 +4.5 |
 
+## レタッチ（RENOVATED・ROOMS の5枚。2026-12-18）
+
+クライアント依頼「寝具のしわを取る・明るく清潔に」を `retouch.py` で build の出力に上書きで掛けている。
+**`build.mjs` を回し直したら、続けて必ず `retouch.py` も回すこと**（回さないと未レタッチに戻る。二度掛けはしない）。
+
+```bash
+python3 -m venv .venv-photos && .venv-photos/bin/pip install numpy pillow opencv-python-headless
+.venv-photos/bin/python scripts/photos/retouch.py                 # public/photos/ に上書き
+.venv-photos/bin/python scripts/photos/retouch.py --preview /tmp/x # 上書きせず before/after とマスクを出す
+```
+
+- 寝具：写真ごとに手で引いた多角形 × 明るく無彩色の画素をマスクにし、しわ（中域の陰影）だけをならす。織り目は残す
+- 光：L\* トーンカーブで中央値 56 → 約 63、影を持ち上げ、ハイライトは丸める。明るい無彩色の黄みを少し抜く
+- 原本 `IMG_6185.JPG`・`IMG_6207.JPG` は現在 `SOURCE_DIRS` のどこにも無い（2026-12-18 時点）。この2枚は build を回せない
+
 ## 出力
 
 ```
